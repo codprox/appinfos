@@ -1,0 +1,28 @@
+Politique de confidentialité — EduPilot
+
+Projet de texte à valider par l’établissement avant publication.
+Dernière mise à jour du projet : 17 décembre 2026.
+
+1. Objet
+Cette politique décrit les principes de traitement des données dans les espaces EduPilot, afin d’assurer la gestion de la formation, l’accompagnement pédagogique et les services scolaires.
+
+2. Données concernées
+Selon les services utilisés : identité et coordonnées, compte et rôle, inscription et parcours scolaire, travaux, réponses, notes, présences, progression, documents fournis, factures et références de paiements, échanges pédagogiques et journaux techniques. Les documents d’identité ou autres pièces ne doivent être demandés que lorsqu’ils sont nécessaires.
+
+3. Utilisation
+Les données servent à gérer les comptes, organiser les cours, suivre la scolarité, traiter les évaluations et demandes administratives, enregistrer les paiements, communiquer les informations utiles et sécuriser le service.
+
+4. Accès et confidentialité
+Chaque utilisateur accède aux informations autorisées par son rôle, ses permissions et son périmètre. Les identifiants sont personnels. Signaler tout accès suspect à l’établissement.
+
+5. Prestataires et services externes
+Certains services peuvent être fournis par des prestataires activés par l’établissement (hébergement, visioconférence, paiement ou communication). Les liens de classe virtuelle conduisent à un service tiers. L’établissement doit préciser les prestataires réellement utilisés, les modalités de traitement et les transferts éventuels avant publication.
+
+6. Conservation
+Les durées de conservation et les modalités d’archivage sont définies par l’établissement suivant ses obligations et les besoins du suivi scolaire. Elles doivent être documentées et communiquées avant publication.
+
+7. Demandes et contact
+Pour toute question concernant ses données, une correction ou une demande d’accès, l’utilisateur peut contacter le service administratif de son établissement. Les coordonnées du responsable et les modalités d’exercice des droits doivent être précisées dans la version validée de cette politique.
+
+8. Évolution
+Toute modification de la politique validée doit être portée à la connaissance des utilisateurs.

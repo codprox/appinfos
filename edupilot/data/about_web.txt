@@ -1,0 +1,21 @@
+À propos d’EduPilot
+
+EduPilot est une plateforme numérique de gestion des établissements de formation et d’apprentissage en présentiel et à distance.
+
+Notre vision
+
+Faciliter l’accès à la formation, accompagner chaque apprenant et simplifier les missions pédagogiques, administratives et financières des équipes de formation.
+
+Les services d’EduPilot
+
+• Gestion des centres, filières, années académiques, sessions et inscriptions.
+• Cours, chapitres, supports pédagogiques, emplois du temps et classes virtuelles.
+• Devoirs, QCM, évaluations, notes, bulletins et suivi des présences.
+• Suivi de la progression, communication pédagogique et actualités.
+• Demandes de documents scolaires et consultation des pièces autorisées.
+• Frais de scolarité, paiements, reçus et suivi financier.
+• Tableaux de bord, administration des comptes et permissions.
+
+Les fonctionnalités disponibles dépendent du profil, des droits accordés, de l’établissement et des services activés.
+
+L’espace web de gestion accompagne les équipes pédagogiques, administratives et financières : organisation des formations, gestion des dossiers et pilotage selon les autorisations.

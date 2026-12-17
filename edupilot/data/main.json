@@ -1,0 +1,11 @@
+{
+    "version": "1.0.0",
+    "database": "https://codprox.github.io/appinfos/edupilot/data/",
+    "x86_64": "",
+    "arm64-v8a": "",
+    "armeabi-v7a": "",
+    "ios": "",
+    "playstore": "",
+    "about": "Plateforme de gestion pédagogique et administrative, de formation à distance et de suivi de la scolarité.",
+    "titleApp": "EduPilot"
+}

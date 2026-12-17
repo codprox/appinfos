@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Respect et intégrité",
+        "description": "Respecter les étudiants, les enseignants et le personnel ; réaliser les évaluations avec honnêteté."
+    },
+    {
+        "title": "Confidentialité",
+        "description": "Protéger les données scolaires, les résultats et les échanges privés ; ne pas diffuser de données sans autorisation."
+    },
+    {
+        "title": "Assiduité et responsabilité",
+        "description": "Suivre les cours, respecter les échéances et fournir des informations exactes."
+    },
+    {
+        "title": "Sécurité",
+        "description": "Garder ses identifiants personnels et signaler tout incident ou accès suspect."
+    },
+    {
+        "title": "Propriété des contenus",
+        "description": "Respecter les droits sur les cours, les supports et les travaux ; ne pas redistribuer les ressources sans autorisation."
+    }
+]

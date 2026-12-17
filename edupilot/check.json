@@ -1,0 +1,29 @@
+{
+    "version": "3.1.0",
+    "url": "https://codprox.github.io/appinfos/edupilot/",
+    "privacy": {
+        "mobile": "https://codprox.github.io/appinfos/edupilot/data/privacy.txt",
+        "web": "https://codprox.github.io/appinfos/edupilot/data/privacy_web.txt"
+    },
+    "terms_conditions": {
+        "mobile": "https://codprox.github.io/appinfos/edupilot/data/terms_conditions.txt",
+        "web": "https://codprox.github.io/appinfos/edupilot/data/terms_conditions_web.txt"
+    },
+    "about": {
+        "mobile": "https://codprox.github.io/appinfos/edupilot/data/about.txt",
+        "web": "https://codprox.github.io/appinfos/edupilot/data/about_web.txt"
+    },
+    "payment_policy": {
+        "mobile": "https://codprox.github.io/appinfos/edupilot/data/payment_policy.txt",
+        "web": "https://codprox.github.io/appinfos/edupilot/data/payment_policy_web.txt"
+    },
+    "bundle": {
+        "mobile": "",
+        "web": ""
+    },
+    "titleApp": "EduPilot",
+    "slogan": "Votre formation, partout et à tout moment.",
+    "icon": "https://codprox.github.io/appinfos/edupilot/icon.png",
+    "iconwhite": "https://codprox.github.io/appinfos/edupilot/icon-white.png",
+    "background": "https://codprox.github.io/appinfos/edupilot/background.png"
+}
