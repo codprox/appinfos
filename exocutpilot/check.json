@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "url": "https://codprox.github.io/appinfos/exocutpilot/",
+  "titleApp": "ExoCut Pilot",
+  "slogan": "Nous créons l’avenir.",
+  "platform": "Windows 10/11 x64",
+  "about": {
+    "desktop": "https://codprox.github.io/appinfos/exocutpilot/data/about.txt",
+    "web": "https://codprox.github.io/appinfos/exocutpilot/data/about_web.txt"
+  },
+  "privacy": {
+    "desktop": "https://codprox.github.io/appinfos/exocutpilot/data/privacy.txt",
+    "web": "https://codprox.github.io/appinfos/exocutpilot/data/privacy_web.txt"
+  },
+  "terms_conditions": {
+    "desktop": "https://codprox.github.io/appinfos/exocutpilot/data/terms_conditions.txt",
+    "web": "https://codprox.github.io/appinfos/exocutpilot/data/terms_conditions_web.txt"
+  },
+  "guide": "https://codprox.github.io/appinfos/exocutpilot/data/guide.json",
+  "download": {
+    "windows_x64": ""
+  },
+  "icon": "https://codprox.github.io/appinfos/exocutpilot/icon.png",
+  "payment_required": false
+}

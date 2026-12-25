@@ -1,0 +1,11 @@
+Conditions d’utilisation — ExoCut Pilot
+Version de travail du 25 décembre 2026. À réviser avant publication.
+
+1. Licence. Le code original d’ExoCut Pilot est publié sous licence MIT. Les composants et médias tiers conservent leurs propres licences, parfois différentes.
+2. Gratuité. Le logiciel n’exige ni abonnement, ni compte utilisateur, ni paiement pour utiliser les fonctions disponibles. Les services tiers externes éventuellement choisis par l’utilisateur ne font pas partie de cette promesse.
+3. Droits d’auteur. L’utilisateur doit avoir les droits nécessaires pour importer, modifier et publier les vidéos, musiques, images et polices.
+4. Responsabilité. Le logiciel est fourni sans garantie, dans les limites permises par le droit applicable. Vérifier les exports avant toute diffusion ou suppression des sources.
+5. Données. Le traitement est local par défaut. Le partage d’un ProjectPack ou d’un projet avec ses médias est une action volontaire.
+6. Compatibilité. Les performances et accélérations matérielles dépendent du matériel, de Windows, des pilotes et de FFmpeg inclus dans la distribution.
+7. Extensions. Frei0r et RNNoise peuvent nécessiter des bibliothèques ou modèles supplémentaires ; dotLottie intègre un lecteur local mais le rendu animé complet n’est pas encore exportable.
+8. Contact. Renseigner l’adresse publique de support et les mentions légales de l’éditeur avant lancement officiel.

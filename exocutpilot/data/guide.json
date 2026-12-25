@@ -1,0 +1,79 @@
+{
+  "title": "ExoCut Pilot — Guide utilisateur",
+  "version": "1.0.0",
+  "language": "fr",
+  "updated": "2026-12-25",
+  "overview": "Montage vidéo local, gratuit et sans filigrane imposé. La création, la narration et l’export fonctionnent sans compte ni abonnement.",
+  "chapters": [
+    {
+      "title": "Créer et enregistrer un projet",
+      "content": "Depuis Bienvenue, choisir Montage libre, StoryMaker ou FormationPack. Sauvegarder avec Ctrl+S. Fermer le projet revient à l’accueil, Quitter ferme le logiciel après confirmation. La sauvegarde automatique aide à récupérer un montage après incident."
+    },
+    {
+      "title": "Importer et ranger les médias",
+      "content": "Dans Médias ou Audio, importer MP4, MOV, images, WAV ou MP3. Les fichiers source restent sur disque. La corbeille retire du projet uniquement un média non utilisé. ProjectPack regroupe projet et fichiers pour le déplacer vers une autre machine."
+    },
+    {
+      "title": "Pistes et timeline",
+      "content": "Dix pistes vidéo, dix pistes texte et dix pistes audio maximum. Clic droit sur une piste pour renommer, colorer, ajuster sa hauteur ou supprimer. Clic droit sur un clip pour scinder, dupliquer ou appliquer des fondus. Roulette sur la règle pour zoomer autour du curseur."
+    },
+    {
+      "title": "Boucle A/B, zoom caméra et arrêt sur image",
+      "content": "Définir A et B sur la règle puis activer Boucle (L). CameraZoom Pilot offre entrée/maintien/sortie, entrée/coupe et sortie seule. Cibler le point à agrandir dans l’aperçu. Figer crée un PNG superposé sans altérer l’original."
+    },
+    {
+      "title": "Effets, raccords, animations et TutorielPilot",
+      "content": "Les catégories Effets et Transitions proposent des miniatures. Studio+ offre les raccords entre deux clips, l’écran partagé et la vitesse variable. TutorielPilot fournit flèches, encadrés, cercles et focus animés sur pistes supérieures. Les packs originaux s’exportent en MP4."
+    },
+    {
+      "title": "SmartMontage et SceneTemplates complets",
+      "content": "Choisir un modèle de film avec intro, parties centrales et conclusion, puis affecter les médias aux emplacements. Le moteur réutilise effets, transitions, zooms et animations existants avec variations contrôlées. Les plans restent éditables sur la timeline."
+    },
+    {
+      "title": "Mixeur, REC et contrôle du son",
+      "content": "Ctrl+M affiche le mixeur audio et les réglages Master (EQ, volume, limiteur). Le bouton REC sur une piste A permet la prise voix. AudioCheck Master mesure l’intensité LUFS et les crêtes du mix composé. Écouter après export, notamment en présence de raccourcis ou de fondus."
+    },
+    {
+      "title": "Exports et publication",
+      "content": "Exporter tout le film, une plage A/B ou une sélection de clips en MP4. Choisir CPU ou encodeur accéléré compatible. PublicationPilot produit successivement plusieurs formats paysage, carré ou vertical. Vérifier le cadrage avant publication."
+    },
+    {
+      "title": "Modules complémentaires v1.0",
+      "content": "Plugins : dotLottie prévisualise trois animations d’origine ; la capture fixe est insérable mais pas encore l’animation vectorielle complète dans l’export. Frei0r fonctionne seulement si le build FFmpeg et les plugins externes sont disponibles. RNNoise nécessite FFmpeg/arnndn et un modèle local .rnnn, choisi par l’utilisateur. Aucune connexion réseau de traitement."
+    },
+    {
+      "title": "Installer ExoCut Pilot sur Windows",
+      "content": "L’installeur NSIS autonome inclut WebView2, FFmpeg et FFprobe lorsqu’il est construit avec le script de release et ses prérequis vérifiés. Les sources ZIP ne sont pas des installateurs. L’exécutable NSIS doit être compilé puis testé sur Windows."
+    },
+    {
+      "title": "Sécurité et vie privée",
+      "content": "Les médias restent locaux. Aucun compte, serveur externe ou abonnement n’est nécessaire pour monter et exporter. Ne pas publier des images/voix sans autorisation. Les projets peuvent contenir des chemins locaux ; nettoyer les données sensibles avant partage."
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "Ctrl+S",
+      "action": "Enregistrer"
+    },
+    {
+      "keys": "Ctrl+Z",
+      "action": "Annuler"
+    },
+    {
+      "keys": "Ctrl+M",
+      "action": "Mixeur"
+    },
+    {
+      "keys": "L",
+      "action": "Boucle A/B"
+    },
+    {
+      "keys": "Espace",
+      "action": "Lecture / pause"
+    },
+    {
+      "keys": "Ctrl+W",
+      "action": "Fermer le projet"
+    }
+  ]
+}

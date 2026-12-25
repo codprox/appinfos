@@ -1,0 +1,13 @@
+À propos d’ExoCut Pilot — Version 1.0.0
+
+ExoCut Pilot est un éditeur vidéo de bureau développé par Exponentiel-GABON, dont la devise est « Nous créons l’avenir. ».
+
+Créé pour les enseignants, les développeurs, les vidéastes et les associations, il propose jusqu’à 30 pistes, un mixeur sonore, des outils CameraZoom, TutorielPilot, SmartMontage, SceneTemplates, effets, transitions et un export MP4.
+
+Le montage et l'export sont réalisés localement. Aucun compte utilisateur n’est nécessaire et aucun abonnement n’est exigé.
+
+Extensions facultatives : Frei0r (FX externes, selon build FFmpeg), dotLottie Web (prévisualisation vectorielle locale et capture fixe) et RNNoise (nettoyage via arnndn avec modèle externe). L’export des animations dotLottie complètes n’est pas encore intégré.
+
+Un installateur NSIS autonome peut être produit sur Windows en incluant WebView2, FFmpeg et FFprobe. Les fichiers sources seuls ne constituent pas un installateur.
+
+Licence du code ExoCut Pilot : MIT. Les composants tiers possèdent leurs propres licences.

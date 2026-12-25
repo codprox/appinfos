@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "titleApp": "ExoCut Pilot",
+  "about": "Éditeur vidéo gratuit et local, multipiste, avec effets, narration, CameraZoom, SmartMontage et export MP4.",
+  "database": "https://codprox.github.io/appinfos/exocutpilot/data/",
+  "x86_64": "",
+  "arm64": "",
+  "privacy": "https://codprox.github.io/appinfos/exocutpilot/data/privacy.txt",
+  "terms": "https://codprox.github.io/appinfos/exocutpilot/data/terms_conditions.txt",
+  "requiresAccount": false
+}
