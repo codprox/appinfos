@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.4",
   "url": "https://codprox.github.io/appinfos/exocutpilot/",
   "titleApp": "ExoCut Pilot",
   "slogan": "Nous créons l’avenir.",
@@ -21,5 +21,10 @@
     "windows_x64": ""
   },
   "icon": "https://codprox.github.io/appinfos/exocutpilot/icon.png",
-  "payment_required": false
+  "payment_required": false,
+  "support": {
+    "email": "exponentielgabon@gmail.com",
+    "phone": "+241 074.51.15.94",
+    "country": "Gabon"
+  }
 }

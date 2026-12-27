@@ -9,3 +9,5 @@ Version de travail du 25 décembre 2026. À réviser avant publication.
 6. Compatibilité. Les performances et accélérations matérielles dépendent du matériel, de Windows, des pilotes et de FFmpeg inclus dans la distribution.
 7. Extensions. Frei0r et RNNoise peuvent nécessiter des bibliothèques ou modèles supplémentaires ; dotLottie intègre un lecteur local mais le rendu animé complet n’est pas encore exportable.
 8. Contact. Renseigner l’adresse publique de support et les mentions légales de l’éditeur avant lancement officiel.
+
+Contact éditeur : EXPONENTIEL-GABON · exponentielgabon@gmail.com · +241 074.51.15.94.

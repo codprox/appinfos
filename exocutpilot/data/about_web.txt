@@ -1,4 +1,4 @@
-À propos d’ExoCut Pilot — Version 1.0.0
+À propos d’ExoCut Pilot — Version 1.0.4
 
 ExoCut Pilot est un éditeur vidéo de bureau développé par Exponentiel-GABON, dont la devise est « Nous créons l’avenir. ».
 
@@ -11,3 +11,11 @@ Extensions facultatives : Frei0r (FX externes, selon build FFmpeg), dotLottie We
 Un installateur NSIS autonome peut être produit sur Windows en incluant WebView2, FFmpeg et FFprobe. Les fichiers sources seuls ne constituent pas un installateur.
 
 Licence du code ExoCut Pilot : MIT. Les composants tiers possèdent leurs propres licences.
+
+CapturePilot (v1.0.1) : capture locale du bureau ou de fenêtres Windows, microphone et import automatique des enregistrements. Le son système requiert une source de boucle DirectShow disponible.
+
+CapturePilot v1.0.4 : fenêtres réellement visibles, prévisualisation ponctuelle des sources, relance FFmpeg compatible et journal d’échec explicite.
+
+Boucle A/B : poignées déplaçables sur la règle ; priorité à la sélection actuelle. CapturePilot : préférences mémorisées localement et récapitulatif avant REC.
+
+Contact EXPONENTIEL-GABON : exponentielgabon@gmail.com · Téléphone : +241 074.51.15.94.

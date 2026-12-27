@@ -1,8 +1,8 @@
 {
   "title": "ExoCut Pilot — Guide utilisateur",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "language": "fr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "overview": "Montage vidéo local, gratuit et sans filigrane imposé. La création, la narration et l’export fonctionnent sans compte ni abonnement.",
   "chapters": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "title": "Boucle A/B, zoom caméra et arrêt sur image",
-      "content": "Définir A et B sur la règle puis activer Boucle (L). CameraZoom Pilot offre entrée/maintien/sortie, entrée/coupe et sortie seule. Cibler le point à agrandir dans l’aperçu. Figer crée un PNG superposé sans altérer l’original."
+      "content": "Définir A et B, puis activer Boucle (L). Les poignées A et B sur la règle se tirent directement à la souris, ou s’ajustent avec les flèches du clavier (0,1 s ; Maj = 1 s). Un clip nouvellement sélectionné devient prioritaire sur une ancienne plage A/B lorsqu’on clique sur Boucle. CameraZoom Pilot offre entrée/maintien/sortie, entrée/coupe et sortie seule. Figer crée un PNG superposé sans modifier l’original."
     },
     {
       "title": "Effets, raccords, animations et TutorielPilot",
@@ -31,7 +31,7 @@
     },
     {
       "title": "Mixeur, REC et contrôle du son",
-      "content": "Ctrl+M affiche le mixeur audio et les réglages Master (EQ, volume, limiteur). Le bouton REC sur une piste A permet la prise voix. AudioCheck Master mesure l’intensité LUFS et les crêtes du mix composé. Écouter après export, notamment en présence de raccourcis ou de fondus."
+      "content": "Ctrl+M affiche le mixeur audio et les réglages Master (EQ, volume, limiteur). Le bouton REC sur une piste A permet la prise voix. AudioCheck Master mesure l’intensité LUFS et les crêtes du mix composé. Écouter après export, notamment en présence de raccourcis ou de fondus. Le mixeur v1.0.1 affiche des niveaux RMS réels en dBFS (-60 à 0), avec faders verticaux sur les pistes et le Master."
     },
     {
       "title": "Exports et publication",
@@ -48,6 +48,14 @@
     {
       "title": "Sécurité et vie privée",
       "content": "Les médias restent locaux. Aucun compte, serveur externe ou abonnement n’est nécessaire pour monter et exporter. Ne pas publier des images/voix sans autorisation. Les projets peuvent contenir des chemins locaux ; nettoyer les données sensibles avant partage."
+    },
+    {
+      "title": "CapturePilot — Enregistrer l’écran et les applications (Windows)",
+      "content": "CapturePilot v1.0.4 : ouvrir Capturer ne masque plus le logiciel. Choisir le bureau ou une fenêtre ; l’aperçu est volontairement déclenché par Tester l’aperçu (image ponctuelle, ExoCut se réduit puis revient). Pour les applications à rendu GPU, le mode fenêtre enregistre d’abord la zone visible de leur fenêtre sur le bureau : garder celle-ci devant les autres fenêtres et à la même position pendant la prise. Le mode direct hwnd reste en secours. Le microphone du PC (défaut) utilise le même moteur WebView2 que REC sur les pistes audio ; Windows peut demander son autorisation. Démarrer déclenche le compte à rebours 3-2-1, puis réduit ExoCut et commence la vidéo et la voix. À l’arrêt, la voix est convertie en WAV et fusionnée dans le MP4, puis une piste audio peut être extraite. Si la fusion échoue, le MP4 muet reste enregistré. Le son des haut-parleurs nécessite toujours une source DirectShow de boucle (Mixage stéréo ou périphérique virtuel), distincte du microphone. Les journaux FFmpeg restent disponibles dans le dossier local des captures. Les fenêtres protégées ou recouvertes et les changements de position pendant la capture peuvent produire des images erronées. Les préférences de fluidité, microphone, curseur et mode source sont conservées localement sur le PC (aucun identifiant de fenêtre obsolète n’est sauvegardé). Un récapitulatif de la source vidéo et de l’audio est visible avant la capture."
+    },
+    {
+      "title": "Support et coordonnées de l’éditeur",
+      "content": "EXPONENTIEL-GABON (Gabon) · Assistance : exponentielgabon@gmail.com · Tél. : +241 074.51.15.94. Lors d’un signalement, communiquer la version et les symptômes sans transmettre de vidéos privées ni de secrets contenus dans les journaux."
     }
   ],
   "shortcuts": [
@@ -74,6 +82,10 @@
     {
       "keys": "Ctrl+W",
       "action": "Fermer le projet"
+    },
+    {
+      "keys": "Flèches sur A/B",
+      "action": "Déplacer le point de boucle de 0,1 s (Maj : 1 s)"
     }
   ]
 }

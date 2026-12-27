@@ -8,3 +8,5 @@ Version de travail du 25 décembre 2026. À vérifier avant publication par l’
 5. Rapports et bugs. L’application ne transmet pas automatiquement les médias, projets ni journaux à Exponentiel-GABON. Si l’utilisateur partage volontairement un rapport, il doit retirer les informations confidentielles.
 6. Conservation et suppression. Les fichiers sont conservés sur le poste de l’utilisateur jusqu’à leur suppression par lui. Les fichiers d’origine ne sont pas supprimés lorsqu’un média est simplement retiré de la bibliothèque du projet.
 7. Contact. L’éditeur devra préciser les coordonnées publiques de support et l’identité juridique avant publication définitive.
+
+Contact éditeur : EXPONENTIEL-GABON · exponentielgabon@gmail.com · +241 074.51.15.94.
