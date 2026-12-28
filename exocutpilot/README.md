@@ -1,9 +1,25 @@
-# ExoCut Pilot — Dossier GitHub Pages
+# ExoCut Pilot — Site de présentation (GitHub Pages)
 
-Reprend la structure du dossier EduPilot fourni en exemple (`check.json`, `data/main.json`, documents publics, icônes et `download/`), avec une identité propre à ExoCut Pilot.
+Version du site adaptée pour `https://codprox.github.io/appinfos/exocutpilot/`.
 
-**Destination suggérée (non publiée par cette archive) :** `https://codprox.github.io/appinfos/exocutpilot/`. Copier le dossier `exocutpilot/` dans le dépôt GitHub Pages correspondant ; vérifier que le déploiement est bien configuré.
+## Navigation et documentation
 
-**Avant publication :** vérifier les coordonnées de support et les mentions légales, vérifier les textes de confidentialité/CGU, construire l'installeur signé sur Windows, scanner l'EXE, publier l'URL réelle du téléchargement dans `check.json` et `data/main.json` puis recalculer la somme SHA-256. Aucune URL d'EXE n'est inventée.
+- `index.html` : page d'accueil **et** pages documentaires intégrées. Les adresses de lecture ressemblent à `index.html#/documents/presentation` ou `index.html#/documents/guide` : tous les liens ouvrent le même site, sans afficher de fichier texte brut.
+- `style.css` : habillage responsive, y compris lecteur documentaire et galerie de captures.
+- `app.js` : navigation interne par `#` (URL partageable, retour navigateur), sélection des rubriques et recherche dans le guide.
+- `icons/` : quatre captures d'écran originales exploitées sur le site (`Splascreen.PNG`, `Interface_principale.PNG`, `Table_de_mixage.PNG`, `About.PNG`).
+- `data/*.txt`, `data/*.json`, `check.json` : **conservés** pour les éventuels clients ou applications qui consomment leurs URL. Ils ne sont pas utilisés comme destinations des liens de documentation du site.
 
-Les textes de la documentation et du manuel local sont synchronisés par `npm run docs:sync`. Le site est purement statique : aucune dépendance CDN.
+Les documents publics présents dans `data/` ont été reproduits dans les articles HTML de `index.html`, sans changer leur contenu. Si les fichiers de documentation source sont mis à jour, exécuter `python tools/build_site.py` depuis le dossier `exocutpilot/` pour synchroniser leur contenu dans le HTML. Ce script n'est **pas** nécessaire au fonctionnement du site publié. Le site ne fait appel à aucune police, bibliothèque ou API externe pour son affichage.
+
+## Téléchargement
+
+Le bouton « Télécharger pour Windows » utilise l'URL Google Drive déjà présente dans `check.json` au moment de cette mise à jour. **Le site n'atteste pas de la sûreté ni de la disponibilité effective du fichier hébergé.** La mention antérieure « en cours de validation » a été supprimée.
+
+## Installation
+
+Copier le dossier complet `exocutpilot/` dans le dépôt GitHub Pages, à l'emplacement `appinfos/exocutpilot/`, puis publier. Ne pas transférer uniquement `index.html` : `style.css`, `app.js`, les images et les données d'application doivent rester à leurs emplacements respectifs.
+
+Il est possible de tester le site directement en double-cliquant `index.html` (mode `file://`), ou via un serveur statique local. Cliquer sur toutes les cartes de documentation, utiliser les boutons de retour, et vérifier les quatre captures d’écran sur ordinateur et téléphone.
+
+**Note éditoriale :** les textes de confidentialité et de conditions d'utilisation sont explicitement marqués « version de travail » dans les données d'origine ; ils doivent être validés par l'éditeur avant publication officielle.
