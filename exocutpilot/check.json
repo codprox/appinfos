@@ -18,7 +18,7 @@
   },
   "guide": "https://codprox.github.io/appinfos/exocutpilot/data/guide.json",
   "download": {
-    "windows_x64": ""
+    "windows_x64": "https://drive.google.com/file/d/1O9YTYqDVX_bzgDnFNzHGa2x-cWN_g9GW/view?usp=sharing"
   },
   "icon": "https://codprox.github.io/appinfos/exocutpilot/icon.png",
   "payment_required": false,
@@ -27,4 +27,4 @@
     "phone": "+241 074.51.15.94",
     "country": "Gabon"
   }
-}
+} 
