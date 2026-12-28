@@ -1,0 +1,6 @@
+# Sortie du générateur, non versionnée
+.site/
+dist/
+__pycache__/
+*.pyc
+.venv/

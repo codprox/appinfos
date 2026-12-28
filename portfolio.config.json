@@ -1,0 +1,22 @@
+{
+  "defaults": { "visibility": "private", "category": "autre", "featured": false },
+  "exclude": ["design", "logos_apps", "php", "pwa", "node_modules", "dist", "site", "archive", "assets", "data", "scripts", "venv", ".venv", "__pycache__"],
+  "projects": {
+    "pharmapilot": { "title": "PharmaPilot", "description": "Solution de gestion de pharmacie : ventes, stocks, inventaire, caisse et suivi opérationnel.", "category": "desktop", "featured": true, "technologies": ["Desktop", "Gestion", "Santé"] },
+    "exocutpilot": { "title": "ExoCut Pilot", "description": "Un atelier de montage vidéo conçu pour simplifier la création de tutoriels et de contenus numériques.", "category": "desktop", "featured": true, "technologies": ["Vidéo", "Création", "Desktop"] },
+    "edupilot": { "title": "EduPilot", "description": "Plateforme numérique d'apprentissage, de suivi pédagogique et de gestion de formations.", "category": "web", "featured": true, "technologies": ["E-learning", "Éducation", "Web"] },
+    "iayamble": { "title": "IA-YAMBLE", "description": "Projet de technologies linguistiques dédié à la valorisation des langues gabonaises.", "category": "ia", "featured": true, "technologies": ["IA", "Langues", "Recherche"] },
+    "finishdev": { "title": "Finish Work", "description": "Outil de productivité pour organiser les priorités et faire avancer les projets.", "category": "pwa", "technologies": ["Productivité", "PWA"] },
+    "dolyfinance": { "title": "Doly Finance", "category": "autre" },
+    "dolyfinancepro": { "title": "Doly Finance Pro", "category": "autre" },
+    "agrogab": { "title": "AgroGab", "category": "autre" },
+    "agromarket": { "title": "AgroMarket", "category": "autre" },
+    "cpfa": { "title": "CPFA", "category": "autre" },
+    "cnss": { "title": "CNSS", "category": "autre" },
+    "digitalschool": { "title": "Digital School", "category": "autre" },
+    "ipngabon": { "title": "IPN Gabon", "category": "autre" },
+    "mailsuspectweb": { "title": "Mail Suspect Web", "category": "web" },
+    "viechere": { "title": "Vie Chère", "category": "autre" },
+    "restapi": { "title": "REST API", "description": "Service web et API pour faciliter l'intégration de fonctionnalités dans des applications.", "category": "web" }
+  }
+}

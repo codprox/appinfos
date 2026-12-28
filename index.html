@@ -1,81 +1,72 @@
-<!DOCTYPE html>
-<html lang="en" ng-app="codproxApp">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <link rel="icon" href="design/icon.jpg" type="image/jpg">
-    <link rel="shortcut icon" href="design/icon.jpg" type="image/jpg">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="design/css/animate/animate.min.css">
-    <link rel="stylesheet" href="design/css/custom.css">
-    <link rel="stylesheet" href="design/css/expoframeworkcss.css">
-    <link rel="stylesheet" href="design/fonts/glyphicons3-3-7/glyphicons.css">
-    <link rel="stylesheet" href="design/css/bootstrap/css/bootstrap.css">
-    <title>AppInfos</title>
-    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/angular_material/1.2.1/angular-material.min.css">
-    <script src="design/js/jquery.3.1.1.js"></script> 
-    <script src="design/js/bootstrap.js"></script> 
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1830">
+  <meta name="description" content="AppInfos, le portfolio des applications, logiciels et solutions numériques conçues par EXPONENTIEL-GABON.">
+  <title>AppInfos — Nos réalisations | EXPONENTIEL-GABON</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/app.css">
+  <script defer src="./assets/projects.js"></script>
+  <script defer src="./assets/app.js"></script>
 </head>
-<body class="x_w-100" ng-controller="rootCtrl">
-    <div ng-cloak>
-        <md-content>
-            <md-toolbar class="md-hue-2 x_c-blue">
-                <div class="md-toolbar-tools">
-                    <h2 flex md-truncate class="x_aligncenter">
-                        Bienvenue sur le portail web de mes applications Mobiles, Desktop et Web
-                    </h2>
-                    <!-- <md-button class="md-icon-button" aria-label="More">
-                        <md-icon md-svg-icon="img/icons/more_vert.svg"></md-icon>
-                    </md-button> -->
-                </div>
-            </md-toolbar>
-        </md-content>
+<body>
+  <a class="skip-link" href="#catalogue">Aller aux projets</a>
+  <div class="announcement"><span class="announcement__pulse"></span> EXPONENTIEL-GABON <span class="announcement__sep">/</span> Un univers de solutions numériques conçues avec passion <span class="announcement__right">Nous créons l’avenir.</span></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#accueil" class="brand" aria-label="AppInfos — retour à l'accueil">
+        <span class="brand__logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 24L14 6l5 10 3-5 7 13H4Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M10 24l5-10 5 10" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg></span>
+        <span class="brand__text"><span class="brand__word">App<strong>Infos</strong></span><small>PORTFOLIO DIGITAL</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#catalogue">Réalisations</a>
+        <a href="#apropos">Notre approche</a>
+      </nav>
+      <div class="nav-actions"><a class="nav-contact" href="mailto:exponentielgabon@gmail.com?subject=Contact%20via%20AppInfos">Parlons de votre projet <span aria-hidden="true">↗</span></a><button id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
     </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigation mobile" hidden><a href="#accueil">Accueil</a><a href="#catalogue">Réalisations</a><a href="#apropos">Notre approche</a><a href="mailto:exponentielgabon@gmail.com">Nous contacter</a></nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow eyebrow--light"><span class="tiny-star">✳</span> LE LABORATOIRE DE NOS IDÉES</span>
+          <h1>Des idées qui<br>deviennent <em>des solutions.</em></h1>
+          <p class="hero__description">Découvrez notre collection de logiciels, applications web, mobiles et outils numériques. Des projets imaginés pour répondre à des besoins concrets.</p>
+          <div class="hero__buttons"><a class="btn btn--light" href="#catalogue">Explorer les réalisations <span>↗</span></a><a class="btn btn--outline" href="#apropos">Qui sommes-nous ? <span>→</span></a></div>
+          <div class="hero__proof"><span class="hero__avatars"><span>W</span><span>M</span><span>D</span></span><span>Web, mobile, desktop…<strong>Une même ambition : créer utile.</strong></span></div>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__orbit orbit-1"></div><div class="hero__orbit orbit-2"></div><div class="hero__glow"></div>
+          <div class="mock-app"><div class="mock-app__bar"><div class="dots"><i></i><i></i><i></i></div><span>appinfos / dashboard</span><div class="mock-app__bar-icon">···</div></div><div class="mock-app__body"><aside><div class="mock-logo">AI</div><div class="mock-nav active"></div><div class="mock-nav"></div><div class="mock-nav short"></div><div class="mock-nav"></div><div class="mock-nav short"></div><div class="mock-bottom"></div></aside><div class="mock-content"><div class="mock-label">VUE D’ENSEMBLE</div><div class="mock-title">Créons le futur<span>.</span></div><div class="mock-metrics"><div><b>01</b><span>Imaginer</span></div><div><b>02</b><span>Développer</span></div><div><b>03</b><span>Innover</span></div></div><div class="mock-chart"><div class="chart-lines"></div><svg viewBox="0 0 360 95" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8c7bff" stop-opacity=".45"/><stop offset="1" stop-color="#8c7bff" stop-opacity="0"/></linearGradient></defs><path d="M0 82Q30 68 55 72T105 47T165 62T230 31T296 45T360 8L360 95H0Z" fill="url(#area)"/><path d="M0 82Q30 68 55 72T105 47T165 62T230 31T296 45T360 8" fill="none" stroke="#ad9dff" stroke-width="3"/></svg></div><div class="mock-footer-lines"><i></i><i></i><i></i></div></div></div></div>
+          <div class="float-note float-note--top"><span class="note-icon">✦</span><span>Design & innovation<small>Au cœur de chaque projet</small></span></div>
+          <div class="float-note float-note--bottom"><span class="note-icon note-icon--green">✓</span><span>Solutions concrètes<small>Du concept à l'usage</small></span></div>
+        </div>
+      </div>
+      <div class="hero__bottom-line"></div>
+    </section>
 
-    <div class="container x_mt-2">
-        <div class="row"> 
-            <div ng-repeat="item in listApps" class="col-3 x_mb-2">
-                <div class="x_bs-42 x_rounded-bl-10 x_rounded-br-10">
-                    <div class="x_br-all">
-                        <div class="x_pb-2 x_w-100"> 
-                            <span class="x_p-3">
-                                <img class="x_w-10 x_rounded-100" ng-src="{{item.icon}}">
-                            </span> 
-                            <span class="x_b-blue x_p-1 x_floatright x_t-white">
-                                {{ item.dates}}
-                            </span> 
-                        </div>
-                        <figure class="x_m-0 x_b-orange-transparent-30" style="max-height: 170px !important;"> 
-                            <img ng-if="item.bg==''" ng-src="{{item.icon}}" class="x_p-10 x_ml-15 x_rounded-100" style="max-height: 173px !important;"> 
-                            <img ng-if="item.bg!=''" ng-src="{{item.bg}}" class="x_w-100" style="max-height: 173px !important;min-height: 173px !important;"> 
-                        </figure>
-                    </div>
-                    <div class="x_br-all x_p-5">
-                        <div class="">
-                            <a href="/{{item.app}}" tabindex="0" target="_blank">
-                                <h5>{{item.title}}</h5>
-                            </a>
-                        </div>
-                        
-                        <div class="x_fz12 x_alignjustify">
-                            <p>
-                                {{item.description}}
-                            </p>
-                        </div> 
-                    </div> 
-                </div>
-            </div>  
-        </div> 
-    </div>
+    <section class="metrics-strip"><div class="container metrics-strip__grid"><div><strong id="stat-total">—</strong><span>Projets présentés</span></div><div><strong id="stat-desktop">—</strong><span>Solutions desktop</span></div><div><strong id="stat-mobile">—</strong><span>Applications mobiles</span></div><div><strong id="stat-web">—</strong><span>Web & PWA</span></div></div></section>
 
-    <!-- Angular Material Dependencies -->
-    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-animate.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-aria.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-messages.min.js"></script>
-    
-    <!-- Angular Material Javascript now available via Google CDN; version 1.2.1 used here -->
-    <script src="https://ajax.googleapis.com/ajax/libs/angular_material/1.2.1/angular-material.min.js"></script>
-    <script src="design/js/app.js"></script>
+    <section id="catalogue" class="catalogue section-pad">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow"><span class="eyebrow__rule"></span> NOTRE SAVOIR-FAIRE EN ACTION</span><h2>Un aperçu de <span>nos réalisations.</span></h2><p>Explorez les projets qui prennent vie derrière nos écrans.</p></div><div class="section-head__aside"><span class="sparkle" aria-hidden="true">✳</span><span>Chaque idée mérite<br>de devenir réalité.</span></div></div>
+        <div class="portfolio-controls"><div class="category-filters" id="category-filters" role="group" aria-label="Filtrer par catégorie"></div><div class="tools"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.5"/><path d="m16 16 4.4 4.4"/></svg><input type="search" id="search-input" placeholder="Rechercher un projet..." aria-label="Rechercher un projet"></label><label class="sort-wrap"><span class="sr-only">Trier les projets</span><select id="sort-select"><option value="featured">À la une</option><option value="recent">Plus récents</option><option value="name">Nom A–Z</option></select></label></div></div>
+        <div class="catalogue__count"><span id="result-count">Chargement des réalisations…</span><span class="count-decoration" aria-hidden="true">✳</span></div>
+        <div id="project-grid" class="project-grid" aria-live="polite"><div class="loading-state">Préparation du catalogue…</div></div>
+        <div id="empty-state" class="empty-state" hidden><div>⌕</div><h3>Aucun projet trouvé</h3><p>Essayez une autre recherche ou une autre catégorie.</p><button id="reset-filters" class="btn btn--dark">Tout afficher <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section id="apropos" class="about section-pad"><div class="container about__grid"><div class="about__intro"><span class="eyebrow eyebrow--light"><span class="eyebrow__rule"></span> CE QUI NOUS ANIME</span><h2>La technologie au service de <em>l'essentiel.</em></h2><p>Chez EXPONENTIEL-GABON, nous concevons des produits numériques avec une conviction : un bon logiciel ne se mesure pas à sa complexité, mais à son utilité.</p><a class="btn btn--light" href="mailto:exponentielgabon@gmail.com?subject=Projet%20numerique">Construisons ensemble <span>↗</span></a></div><div class="values-grid"><div class="value-card"><span>01 /</span><b>Imaginer</b><p>Comprendre un besoin et transformer une idée en vision claire.</p></div><div class="value-card"><span>02 /</span><b>Concevoir</b><p>Créer des interfaces soignées, intuitives et accessibles.</p></div><div class="value-card"><span>03 /</span><b>Développer</b><p>Bâtir des solutions fiables, évolutives et adaptées au terrain.</p></div><div class="value-card"><span>04 /</span><b>Accompagner</b><p>Faire vivre les projets au-delà de leur première version.</p></div></div></div></section>
+    <section class="closing"><div class="container closing__inner"><div><span class="eyebrow"><span class="eyebrow__rule"></span> UNE IDÉE EN TÊTE ?</span><h2>Et si le prochain projet<br>était <em>le vôtre ?</em></h2></div><a class="btn btn--dark" href="mailto:exponentielgabon@gmail.com?subject=Demande%20de%20collaboration">Démarrer une conversation <span>↗</span></a></div></section>
+  </main>
+  <footer class="footer"><div class="container footer__inner"><div class="footer__identity"><span class="footer__mark">✳</span><span><strong>EXPONENTIEL-GABON</strong><small>Nous créons l’avenir.</small></span></div><span class="footer__copy">© <span id="current-year">2026</span> Exponentiel-Gabon. Tous droits réservés.</span><a href="#accueil">Retour en haut ↑</a></div></footer>
+
+  <dialog class="detail-dialog" id="project-dialog" aria-labelledby="detail-title"><div class="detail-dialog__shell"><button class="detail-close" id="detail-close" type="button" aria-label="Fermer la présentation">×</button><div id="project-detail"></div></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
