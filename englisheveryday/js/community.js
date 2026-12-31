@@ -82,7 +82,7 @@ export function createCommunity(ctx,deps={}){
  function track(module,event='visits'){
   if(!state.settings.metricsConsent||!modules.includes(module)||!['visits','games','installs'].includes(event))return;
   state.metricsPending??={};const key=day()+'|'+module+'|'+event;state.metricsPending[key]=Math.min(1000,(state.metricsPending[key]||0)+1);commit();
-  clearTimeout(metricTimer);metricTimer=setTimeout(()=>void enqueueMetrics(),120000);metricTimer.unref?.();
+  clearTimeout(metricTimer);metricTimer=setTimeout(()=>void enqueueMetrics(),45000);metricTimer.unref?.();
  }
  async function enqueueMetrics(){
   if(aggregating||!state.settings.metricsConsent||!loaded||!isConfigured())return;
@@ -96,7 +96,7 @@ export function createCommunity(ctx,deps={}){
   }finally{aggregating=false;}if(isOnline())void flush();
  }
  async function consent(enabled){
-  state.settings.metricsConsent=enabled;if(!enabled){state.metricsPending={};for(const r of rows.filter(x=>x.collection==='usage_stats')){try{await store.remove(r.id);}catch{}}rows=rows.filter(x=>x.collection!=='usage_stats');}commit();toast(enabled?'Compteurs facultatifs activés.':'Compteurs désactivés.');if(enabled)ctx.checkInstallMetric?.();render();
+  state.settings.metricsConsent=enabled;if(!enabled){state.metricsPending={};for(const r of rows.filter(x=>x.collection==='usage_stats')){try{await store.remove(r.id);}catch{}}rows=rows.filter(x=>x.collection!=='usage_stats');}commit();toast(enabled?'Compteurs facultatifs activés.':'Compteurs désactivés.');if(enabled){if(modules.includes(getView()))track(getView());ctx.checkInstallMetric?.();}render();
  }
  return {page,settings,propose,click,submit,init,flush,track,enqueueMetrics,consent};
 }

@@ -38147,6 +38147,492 @@
       "icon": "🪴",
       "kind": "phrase",
       "level": 1
+    },
+    {
+      "id": "v16-daily-001",
+      "category": "morning",
+      "fr": "Le réveil a sonné, mais j’ai encore sommeil.",
+      "en": "The alarm went off, but I’m still sleepy.",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-002",
+      "category": "morning",
+      "fr": "Tu peux me réveiller dans cinq minutes ?",
+      "en": "Can you wake me up in five minutes?",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-003",
+      "category": "morning",
+      "fr": "Laisse entrer un peu de lumière.",
+      "en": "Let some light in.",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-004",
+      "category": "morning",
+      "fr": "Je n’ai pas entendu mon réveil.",
+      "en": "I didn’t hear my alarm.",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-005",
+      "category": "morning",
+      "fr": "Je vais me lever dès que tu m’appelles.",
+      "en": "I’ll get up as soon as you call me.",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-006",
+      "category": "morning",
+      "fr": "Je suis presque prêt à partir.",
+      "en": "I’m almost ready to leave.",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-007",
+      "category": "morning",
+      "fr": "J’ai bien envie de rester au lit.",
+      "en": "I feel like staying in bed.",
+      "icon": "🌅",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-008",
+      "category": "bathroom",
+      "fr": "Il reste du dentifrice sur ma brosse.",
+      "en": "There’s still toothpaste on my toothbrush.",
+      "icon": "🪥",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-009",
+      "category": "bathroom",
+      "fr": "L’eau de la douche est trop froide.",
+      "en": "The shower water is too cold.",
+      "icon": "🚿",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-010",
+      "category": "bathroom",
+      "fr": "Je rince mon gobelet.",
+      "en": "I’m rinsing my cup.",
+      "icon": "🚰",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-011",
+      "category": "bathroom",
+      "fr": "J’ai oublié de me laver derrière les oreilles.",
+      "en": "I forgot to wash behind my ears.",
+      "icon": "🧼",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-012",
+      "category": "bathroom",
+      "fr": "Je change ma vieille brosse à dents.",
+      "en": "I’m replacing my old toothbrush.",
+      "icon": "🪥",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-013",
+      "category": "bathroom",
+      "fr": "Je suspends ma serviette pour la faire sécher.",
+      "en": "I hang up my towel to dry.",
+      "icon": "🧺",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-014",
+      "category": "bathroom",
+      "fr": "Attends, quelqu’un est dans les toilettes.",
+      "en": "Wait, someone is in the bathroom.",
+      "icon": "🚽",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-015",
+      "category": "food",
+      "fr": "Je préfère boire mon lait tiède.",
+      "en": "I prefer my milk warm.",
+      "icon": "🥛",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-016",
+      "category": "food",
+      "fr": "Peux-tu couper le pain en deux ?",
+      "en": "Can you cut the bread in half?",
+      "icon": "🍞",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-017",
+      "category": "food",
+      "fr": "Je garde cette banane pour plus tard.",
+      "en": "I’m saving this banana for later.",
+      "icon": "🍌",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-018",
+      "category": "food",
+      "fr": "Ne remplis pas mon bol jusqu’en haut.",
+      "en": "Don’t fill my bowl to the top.",
+      "icon": "🥣",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-019",
+      "category": "food",
+      "fr": "Je voudrais mon œuf bien cuit.",
+      "en": "I’d like my egg well cooked.",
+      "icon": "🍳",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-020",
+      "category": "food",
+      "fr": "Je veux un peu moins de sucre dans mon jus.",
+      "en": "I want a little less sugar in my juice.",
+      "icon": "🥤",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-021",
+      "category": "food",
+      "fr": "Je prends d’abord une petite portion.",
+      "en": "I’ll have a small portion first.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-022",
+      "category": "food",
+      "fr": "Mets un peu de sauce sur mon riz.",
+      "en": "Put a little sauce on my rice.",
+      "icon": "🍚",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-023",
+      "category": "food",
+      "fr": "Il y a encore du poulet dans la marmite.",
+      "en": "There’s still some chicken in the pot.",
+      "icon": "🍗",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-024",
+      "category": "food",
+      "fr": "Je peux goûter ce qu’il y a dans ton assiette ?",
+      "en": "Can I taste what’s on your plate?",
+      "icon": "🥄",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-025",
+      "category": "food",
+      "fr": "Je vais laisser refroidir mon repas.",
+      "en": "I’ll let my food cool down.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-026",
+      "category": "food",
+      "fr": "Je n’ai plus faim, mais je veux de l’eau.",
+      "en": "I’m not hungry anymore, but I want some water.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-027",
+      "category": "school",
+      "fr": "J’ai oublié mon cahier dans la classe.",
+      "en": "I left my notebook in the classroom.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-028",
+      "category": "school",
+      "fr": "Le crayon est trop court pour écrire.",
+      "en": "The pencil is too short to write with.",
+      "icon": "✏️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-030",
+      "category": "school",
+      "fr": "À quelle page sommes-nous ?",
+      "en": "What page are we on?",
+      "icon": "📚",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-031",
+      "category": "school",
+      "fr": "Je n’ai pas eu le temps de recopier.",
+      "en": "I didn’t have time to copy it down.",
+      "icon": "📖",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-032",
+      "category": "school",
+      "fr": "Puis-je emprunter ta règle un instant ?",
+      "en": "Can I borrow your ruler for a moment?",
+      "icon": "📓",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-033",
+      "category": "school",
+      "fr": "J’ai rangé mes affaires avant de sortir.",
+      "en": "I packed up my things before leaving.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-034",
+      "category": "school",
+      "fr": "Le professeur n’a pas encore corrigé mon devoir.",
+      "en": "The teacher hasn’t marked my homework yet.",
+      "icon": "🧑‍🏫",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-035",
+      "category": "play",
+      "fr": "Fais-moi une passe quand je suis prêt.",
+      "en": "Pass the ball to me when I’m ready.",
+      "icon": "⚽",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-036",
+      "category": "play",
+      "fr": "Il manque une pièce au puzzle.",
+      "en": "A piece of the puzzle is missing.",
+      "icon": "🧩",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-037",
+      "category": "play",
+      "fr": "On recommence avec les mêmes règles ?",
+      "en": "Shall we start again with the same rules?",
+      "icon": "🎲",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-038",
+      "category": "play",
+      "fr": "Attends que je descende du toboggan.",
+      "en": "Wait until I get off the slide.",
+      "icon": "🛝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-039",
+      "category": "play",
+      "fr": "Je te prête mon jouet pendant cinq minutes.",
+      "en": "You can borrow my toy for five minutes.",
+      "icon": "🧸",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-040",
+      "category": "play",
+      "fr": "Le ballon a roulé sous la voiture.",
+      "en": "The ball rolled under the car.",
+      "icon": "⚽",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-041",
+      "category": "play",
+      "fr": "Ne quitte pas encore la partie.",
+      "en": "Don’t leave the game yet.",
+      "icon": "🎮",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-042",
+      "category": "family",
+      "fr": "Je vais aider papa à porter les courses.",
+      "en": "I’m going to help Dad carry the groceries.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-043",
+      "category": "family",
+      "fr": "Viens t’asseoir à côté de moi.",
+      "en": "Come and sit next to me.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-044",
+      "category": "family",
+      "fr": "Ça m’a fait plaisir de te voir aujourd’hui.",
+      "en": "It was nice to see you today.",
+      "icon": "❤️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-045",
+      "category": "family",
+      "fr": "On range ensemble avant le dîner ?",
+      "en": "Shall we tidy up together before dinner?",
+      "icon": "🧹",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-046",
+      "category": "family",
+      "fr": "Je vais raconter ma journée à maman.",
+      "en": "I’m going to tell Mom about my day.",
+      "icon": "👪",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-047",
+      "category": "family",
+      "fr": "Passe-moi le téléphone, je veux lui dire bonjour.",
+      "en": "Give me the phone, I want to say hello.",
+      "icon": "📞",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-048",
+      "category": "family",
+      "fr": "Merci d’avoir attendu avec moi.",
+      "en": "Thanks for waiting with me.",
+      "icon": "🤗",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-049",
+      "category": "bedroom",
+      "fr": "Laisse la porte un peu ouverte.",
+      "en": "Leave the door slightly open.",
+      "icon": "🌙",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-050",
+      "category": "bedroom",
+      "fr": "Je n’arrive pas à trouver une position confortable.",
+      "en": "I can’t find a comfortable position.",
+      "icon": "🛏️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-051",
+      "category": "bedroom",
+      "fr": "Remonte la couverture sur mes pieds.",
+      "en": "Pull the blanket up over my feet.",
+      "icon": "🛌",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-052",
+      "category": "bedroom",
+      "fr": "Je vais éteindre ma lampe de chevet.",
+      "en": "I’m going to turn off my bedside lamp.",
+      "icon": "💡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-053",
+      "category": "bedroom",
+      "fr": "Encore une page avant de dormir, s’il te plaît.",
+      "en": "One more page before bed, please.",
+      "icon": "📖",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-054",
+      "category": "bedroom",
+      "fr": "Je me suis réveillé au milieu de la nuit.",
+      "en": "I woke up in the middle of the night.",
+      "icon": "🌙",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v16-daily-055",
+      "category": "bedroom",
+      "fr": "Mets ton pyjama sous ton oreiller.",
+      "en": "Put your pajamas under your pillow.",
+      "icon": "🛏️",
+      "kind": "phrase",
+      "level": 1
     }
   ],
   "verbs": [

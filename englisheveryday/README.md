@@ -1,16 +1,17 @@
-# EnglishEveryday V1.5 — Community Edition
+# EnglishEveryday V1.6 — Navigation mobile et audio
 **L’anglais du quotidien, sans pression. Une création EXPONENTIEL-GABON.**  
+> Important : avant toute mise à jour, lire CHANGELOG_V16.md. Conserver le fichier js/firebase-config.js déjà configuré sur GitHub ; les archives contiennent un modèle vide.
 Contact : exponentielgabon@gmail.com · WhatsApp +241 074.51.15.94
 
 ## Démarrage et publication
-- **LOCAL** : décompresser, ouvrir EnglishEveryday-V1.5, double-cliquer sur start_windows.bat (Python 3 requis), ouvrir http://localhost:8080/. Ne pas ouvrir index.html directement.
-- **GITHUB** : copier le contenu décompressé dans le dossier déjà publié `appinfos/englisheveryday/` de votre dépôt (la racine du ZIP contient index.html, js/, data/, assets/ et sw.js). Ne pas créer un sous-dossier V1.5 supplémentaire. Commit/push puis vérifier l’URL https://codprox.github.io/appinfos/englisheveryday/ .
+- **LOCAL** : décompresser, ouvrir EnglishEveryday-V1.6, double-cliquer sur start_windows.bat (Python 3 requis), ouvrir http://localhost:8080/. Ne pas ouvrir index.html directement.
+- **GITHUB** : copier le contenu décompressé dans le dossier déjà publié `appinfos/englisheveryday/` de votre dépôt (la racine du ZIP contient index.html, js/, data/, assets/ et sw.js). Ne pas créer un sous-dossier V1.6 supplémentaire. Commit/push puis vérifier l’URL https://codprox.github.io/appinfos/englisheveryday/ .
 - Ne pas vider le stockage du site, ne pas désinstaller l'ancienne PWA. Conserver l'URL et le chemin identiques : les profils, favoris, progression, scènes, enregistrements et ajouts locaux restent sur la même origine.
-- Après le déploiement, ouvrir avec Internet et attendre que le nouveau service worker termine le cache (V1.5). Actualiser/rouvrir, puis vérifier en mode avion. L'audio hors ligne dépend d’une voix anglaise locale installée dans Android.
+- Après le déploiement, ouvrir avec Internet et attendre que le nouveau service worker termine le cache (V1.6). Actualiser/rouvrir, puis vérifier en mode avion. L'audio hors ligne dépend d’une voix anglaise locale installée dans Android.
 - Pas de Netlify. Aucun npm/build ni serveur distant nécessaire pour apprendre.
 
 ## V1.5
-- 4 203 fiches (232 nouvelles), 35 univers, 375 verbes, 68 scènes, 441 repères, 14 univers visuels, 34 missions, 25 dialogues, 15 histoires.
+- 4 257 fiches (54 nouvelles depuis V1.5), 35 univers, 375 verbes, 68 scènes, 441 repères, 14 univers visuels, 34 missions, 25 dialogues, 15 histoires.
 - Nouveau : Greetings & Farewells, Surprise Me, My Words Today (fiches du catalogue écoutées dans la journée), Family Challenge (2 joueurs sur le même appareil), My Sandbox, EnglishEveryday Community.
 - Auto : thème clair de 06 h 00 à 17 h 59, sombre de 18 h 00 à 05 h 59, indépendamment de la préférence système. Clair et Sombre restent manuels.
 - L'invite d'installation centrale propose « Installer maintenant » puis demande la confirmation native du navigateur si disponible. Si la PWA est déjà détectée en mode autonome/installation confirmée/Chrome getInstalledRelatedApps, les invites, boutons et bloc parent d'installation disparaissent. Un navigateur intégré WhatsApp/Facebook ou Safari peut imposer le menu d'installation ; aucun site ne peut imposer une installation sans interaction. La détection entre deux navigateurs/installations anciennes n'est pas universelle.

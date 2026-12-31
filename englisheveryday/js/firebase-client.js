@@ -27,7 +27,7 @@ export async function sendRecord(record){
  const c=await cloud(), user=await anonymous(c), id=user.uid+'_'+record.id;
  const ref=c.db.doc(c.store,record.collection,id);
  // Create-only server rules; stable ID permits safe retry after a lost response.
- const payload={...record.payload,owner_uid:user.uid,created_at:c.db.serverTimestamp(),app_version:'1.5.0'};
+ const payload={...record.payload,owner_uid:user.uid,created_at:c.db.serverTimestamp(),app_version:'1.6.0'};
  try{await c.db.setDoc(ref,payload);}
  catch(err){
   // The first write may have committed even if no confirmation was received.

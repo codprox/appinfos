@@ -8,7 +8,7 @@ export function createInstall(ctx){
  const mark=value=>{confirmed=value;try{if(value)localStorage.setItem('ee.install.confirmed','yes');else localStorage.removeItem('ee.install.confirmed')}catch{}};
  const installed=()=>installedMode()||confirmed||remembered();
  const button=(label='⬇ Installer l’application',cls='btn secondary')=>installed()?'':`<button data-install-surface class="${cls}" data-action="install">${label}</button>`;
- function checkMetric(){if(!installed()||!ctx.state.settings.metricsConsent)return;if(ctx.state.installMetricRecorded)return;ctx.state.installMetricRecorded=true;ctx.commit();ctx.track('home','installs');}
+ function checkMetric(){if(!installed()||!ctx.state.settings.metricsConsent)return;if(ctx.state.installMetricRecorded)return;ctx.state.installMetricRecorded=true;ctx.track('home','installs');void ctx.flushMetrics?.();}
  function close(){if(dialog){dialog.close?.();dialog.remove();dialog=null;}}
  function update(){if(installed()){close();document.querySelectorAll?.('[data-install-surface]')?.forEach(x=>x.remove());checkMetric();}}
  function instructions(){

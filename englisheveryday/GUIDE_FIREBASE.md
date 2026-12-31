@@ -1,5 +1,6 @@
-# EnglishEveryday V1.5 — Configuration Firebase pas à pas
+# EnglishEveryday V1.6 — Configuration Firebase pas à pas
 **EXPONENTIEL-GABON** · Ce guide et les règles sont des modèles : l'administrateur du projet doit les valider avant de partager publiquement.
+> Mise à jour V1.6 : conserver votre js/firebase-config.js déjà configuré. Les règles et collections V1.5 restent compatibles. Voir CHANGELOG_V16.md pour les nouveaux indicateurs (appareils estimés, périodes, pagination). 
 
 ## 1. Projet Firebase
 Dans la console https://console.firebase.google.com/, choisir le projet englisheveryday. Vos captures montrent Auth email/mot de passe, Google et anonyme actifs ; Firestore (default) créé avec règles fermées ; Messaging ouvert ; application Web enregistrée.
@@ -38,7 +39,7 @@ Les règles ne constituent pas un véritable limiteur anti-spam : l'application 
 2. Copier l'UID de ce compte dans la console Authentication.
 3. Firestore → Données → Créer une collection nommée **admins**. ID de document = cet UID exact. Champ facultatif : role (string) = admin. Ce document est créé par vous via la console propriétaire ; le public ne peut pas le créer. Supprimez le document pour retirer l'accès.
 4. Dans le ZIP LOCAL, lancer start_admin_windows.bat, qui ouvre http://localhost:8081/admin/. Le port différent évite de réutiliser les sessions anonymes du port 8080. Le tableau de bord n'est PAS dans le ZIP GitHub public.
-5. Connectez-vous. Le tableau affiche avis, note, propositions, erreurs, expressions regroupées par texte normalisé, compteurs volontaires par module, installations détectées et parties. Il permet la modération (pending/accepted/rejected/completed) et suppression. Les lectures sont bornées à 1000 documents récents par collection ; les totaux sont signalés partiels si la limite est atteinte. Pour un grand volume, prévoir une agrégation serveur, une pagination et une politique de conservation.
+5. Connectez-vous. Le tableau affiche avis, note, propositions, erreurs, expressions regroupées par texte normalisé, compteurs volontaires par module, installations détectées et parties. Il permet la modération (pending/accepted/rejected/completed) et suppression. Le tableau charge d’abord 1000 documents récents par collection. Les statistiques antérieures peuvent être chargées manuellement par lots de 1000. Les totaux sont signalés partiels si la limite est atteinte. Pour un grand volume, prévoir une agrégation serveur et une politique de conservation.
 6. Les collections feedbacks, expression_requests, suggestions, usage_stats se créent automatiquement au premier envoi valide.
 7. Si le navigateur refuse la connexion locale, vérifier Authentication → Paramètres → Domaines autorisés ; ajouter localhost si nécessaire. Pour le site public, vérifier codprox.github.io (pas le chemin /appinfos/englisheveryday/).
 

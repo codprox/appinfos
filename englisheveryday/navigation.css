@@ -1,0 +1,121 @@
+/* V1.6 — drill-down screens and touch-first layouts. Existing palette works in both themes. */
+html{scroll-behavior:auto}
+body{min-width:0}
+.shell,.content,#screen-content{min-width:0;max-width:100%}
+.content{overflow-wrap:anywhere}
+.sidebar{overflow-y:auto}
+.detail-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+.detail-back,.fx-back,.pagehead .back{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px!important;border:1px solid var(--line);border-radius:12px;background:var(--surface)!important;color:var(--accent-ink)!important;font-size:14px;font-weight:800}
+.detail-nav .result-meta{font-size:12px;text-align:right}
+.daily-detail-hero{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:19px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:14px}
+.daily-detail-icon{width:68px;height:68px;display:grid;place-items:center;background:var(--accent-bg);border-radius:17px;font-size:40px;flex:none}
+.daily-detail-hero>div:nth-child(2){flex:1;min-width:0}
+.daily-detail-hero h1{margin:0;font-size:clamp(24px,4vw,32px);line-height:1.15;letter-spacing:-.7px}
+.daily-detail-hero p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.daily-done{font-size:13px;padding:8px 13px}
+.daily-stage.suggested{border-color:var(--teal)}
+.daily-stage span:last-child{font-size:11px}
+.detail-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;background:var(--surface2);border:1px solid var(--line);border-radius:15px;margin-bottom:20px}
+.detail-tabs button{min-height:46px;padding:8px 10px;border-radius:11px;background:transparent;color:var(--muted);font-weight:800;font-size:14px}
+.detail-tabs button.active{background:var(--accent-bg);color:var(--accent-ink);box-shadow:var(--shadow)}
+.detail-tabs span{font-size:11px;margin-left:4px;white-space:nowrap}
+.daily-more{margin-top:14px}.daily-dialogue{margin-top:0}
+.daily-expressions .heading{margin-bottom:9px}
+.atlas-group-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.atlas-group-tile{display:flex;flex-direction:column;min-width:0;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:17px;text-align:left;box-shadow:var(--shadow)}
+.atlas-group-tile .art-scene{width:100%;border-radius:12px}
+.atlas-group-tile>div:last-child{padding:8px 4px}
+.atlas-group-tile strong,.atlas-group-tile small{display:block;overflow-wrap:anywhere}
+.atlas-group-tile strong{font-size:14px;line-height:1.2}
+.atlas-group-tile small{color:var(--muted);font-size:12px;margin-top:5px}
+.atlas-stage{margin-top:0}
+.atlas-stage .barrow{margin:9px 0}
+.atlas-stage .pills{flex-wrap:wrap;overflow:visible;gap:5px}
+.atlas-stage .pill{white-space:normal}
+.atlas-stage-title{flex-wrap:wrap}
+.atlas-stage-title>div:first-child{flex:1;min-width:0}
+.atlas-arrows{flex:none}
+.room-grid .room-card.active{border-color:var(--line);background:var(--surface)}
+.atlas-pin-row{gap:5px;padding:7px 0}
+.pin-chip{min-width:34px;min-height:34px}
+.atlas-detail .object-detail{min-width:0}
+.conversation-banner{max-width:280px;margin:12px auto}
+.conversation-banner.square-scene{max-width:210px}
+#screen-content input,#screen-content select,#screen-content textarea{max-width:100%;min-width:0}
+.phrase-actions{flex-wrap:wrap}
+.phrase-actions .btn{min-width:0}
+.category>span:last-child{min-width:0}
+.dialogue-line>div:first-child{min-width:0}
+#audio-feedback{position:fixed;z-index:90;left:50%;bottom:22px;transform:translateX(-50%);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:10px 16px;box-shadow:0 4px 24px #0003;text-align:center;max-width:90vw;width:max-content;font-size:13px;font-weight:700;pointer-events:none}
+#audio-feedback[hidden]{display:none}
+button.speaking{outline:2px solid var(--teal);outline-offset:1px}
+@media(max-width:1050px){.atlas-group-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){
+ .sidebar{display:none}.shell{display:block}.content{padding:16px 16px calc(94px + env(safe-area-inset-bottom))}
+ .topbar .mobile-brand{display:flex}.topbar .eyeline{display:none}
+ .mobile-nav{position:fixed;bottom:0;left:0;right:0;z-index:10;display:flex;background:var(--surface);border-top:1px solid var(--line);padding:7px 3px max(7px,env(safe-area-inset-bottom));justify-content:space-around;box-shadow:0 -5px 25px #1737470e}
+ .mobile-nav button{flex:1;min-width:0;display:grid;place-items:center;gap:4px;font-size:11px;font-weight:750;background:transparent;border-radius:10px;padding:6px 3px;color:var(--muted)}
+ .mobile-nav button span{font-size:22px}.mobile-nav button.active{background:var(--accent-bg);color:var(--accent-ink)}
+ .compact-topbar{margin-bottom:10px;justify-content:space-between;flex-wrap:nowrap;gap:6px}
+ .compact-topbar .mobile-brand{min-width:0}
+ .compact-topbar .brand{gap:7px;min-width:0}
+ .compact-topbar .brandmark{width:32px;height:32px;font-size:18px;flex:none}
+ .compact-topbar .brand b{font-size:14px;letter-spacing:-.4px}
+ .compact-topbar .brand small{display:none}
+ .compact-topbar .header-main{width:auto;flex:none;justify-content:end;margin-left:0}
+ .compact-topbar .profile,.compact-topbar .header-about{display:none}
+ .compact-topbar .header-controls{width:auto}
+ .compact-topbar .theme-switch button{min-width:30px;min-height:32px;padding:4px 5px}
+ .compact-topbar .theme-label{display:none}
+ #audio-feedback,#toast{bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media(max-width:600px){
+ .content{padding-left:12px;padding-right:12px}
+ .atlas-group-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .atlas-stage{padding:9px}
+ .daily-detail-hero{padding:12px;gap:10px}
+ .daily-detail-icon{width:50px;height:50px;font-size:30px}
+ .daily-done{min-height:40px;width:100%}
+ .detail-tabs{margin-bottom:14px}
+ .detail-tabs button{font-size:13px;padding:6px}
+ .daily-expressions .cards,.small-mode .daily-expressions .cards{grid-template-columns:1fr}
+ .small-mode .daily-expressions .phrase{padding:12px;gap:9px}
+ .small-mode .daily-expressions .phrase-main{flex-direction:row;text-align:left;align-items:center}
+ .small-mode .daily-expressions .visual{width:54px;height:54px;font-size:32px}
+ .small-mode .daily-expressions .phrase-actions .btn{width:auto}
+ .small-mode .daily-expressions .phrase-actions{justify-content:start}
+ .atlas-workspace{gap:6px}
+ .atlas-workspace .room-main{width:100%;max-width:none}
+ .atlas-detail .object-detail{padding:11px}
+ .atlas-stage-title h2{font-size:19px}
+ .conversation-banner{max-width:188px;margin:8px auto}
+ .conversation-banner.square-scene{max-width:150px}
+ .conversation-panel{padding:12px;margin-top:8px}
+ .header-controls{min-width:0}
+ .fields input,.fields select,.fields textarea,.fx-input,.fx-label select,.searchbox input{font-size:16px}
+ .phrase-actions .iconbtn{width:39px;height:40px}
+}
+@media(max-width:350px){
+ .content{padding-left:9px;padding-right:9px}
+ .categories{grid-template-columns:1fr}
+ .feature-tile strong,.atlas-group-tile strong{font-size:13px}
+ .compact-topbar .brand b{font-size:13px}
+ .compact-topbar .theme-switch button{min-width:26px;padding:3px}
+ .compact-topbar .theme-switch button span{font-size:15px}
+ .detail-tabs button{font-size:12px}
+ .mobile-nav button{font-size:9px}
+}
+@media(max-width:600px){
+ /* Put the current translation immediately below the image, before the secondary marker list. */
+ .atlas-workspace{display:flex;flex-direction:column;align-items:stretch}
+ .atlas-workspace>div:first-child,.atlas-workspace>.atlas-detail{display:contents}
+ .atlas-workspace .room-main{order:1;align-self:center}
+ .atlas-workspace .room-main.square-scene{width:min(100%,max(225px,calc(100svh - 330px)))}
+ .atlas-workspace .object-detail,.atlas-workspace .listen-feedback,.atlas-workspace .atlas-detail>.panel:not(.house-example){order:2;margin:0}
+ .atlas-workspace .atlas-pin-row{order:3}
+ .atlas-workspace .atlas-next{order:4;margin:0}
+ .atlas-workspace .house-example{order:5;margin:4px 0 0}
+}
+.daily-count{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.daily-count .linkbtn{font-size:12px;padding:6px;min-height:40px}
+@media(max-width:380px){.daily-expressions .heading h2{font-size:18px}.daily-count{gap:2px}.daily-count .linkbtn{font-size:11px}}
