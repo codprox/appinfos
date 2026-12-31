@@ -1,4 +1,4 @@
-/* Generated with build_atlas_v14.py; artwork and labels are original. */
+/* Generated with build_atlas_v15.py; artwork and labels are original. */
 export const atlasRooms=[
   {
     "id": "school",
@@ -3935,6 +3935,429 @@ export const atlasRooms=[
         "Bonjour, Madame."
       ]
     ]
+  },
+  {
+    "id": "everyday-goodbye",
+    "sheet": "atlas-everyday",
+    "panel": 0,
+    "group": "greetings",
+    "category": "farewells",
+    "title": "See you after school!",
+    "fr": "À tout à l'heure, après l'école !",
+    "icon": "👋",
+    "objects": [
+      [
+        41.0,
+        20.0,
+        "dire au revoir",
+        "say goodbye",
+        "👋",
+        "Goodbye, Mom!",
+        "Au revoir, maman !"
+      ],
+      [
+        43.0,
+        42.0,
+        "faire signe de la main",
+        "wave",
+        "👋",
+        "See you this afternoon!",
+        "À cet après-midi !"
+      ],
+      [
+        13.0,
+        67.0,
+        "le cartable",
+        "the backpack",
+        "🎒",
+        "Don't forget your backpack.",
+        "N’oublie pas ton cartable."
+      ],
+      [
+        74.0,
+        87.0,
+        "les baskets",
+        "the trainers",
+        "👟",
+        "Put on your trainers.",
+        "Mets tes baskets."
+      ],
+      [
+        87.0,
+        13.0,
+        "l'horloge",
+        "the clock",
+        "🕒",
+        "It's time to leave.",
+        "Il est temps de partir."
+      ],
+      [
+        50.0,
+        81.0,
+        "le paillasson",
+        "the doormat",
+        "🏡",
+        "Wipe your feet on the mat.",
+        "Essuie tes pieds sur le paillasson."
+      ]
+    ]
+  },
+  {
+    "id": "everyday-schoolhello",
+    "sheet": "atlas-everyday",
+    "panel": 1,
+    "group": "greetings",
+    "category": "politeness",
+    "title": "Hello, my friend!",
+    "fr": "Bonjour, mon ami !",
+    "icon": "🤝",
+    "objects": [
+      [
+        36.0,
+        49.0,
+        "saluer",
+        "say hello",
+        "👋",
+        "Hi! How are you?",
+        "Salut ! Comment vas-tu ?"
+      ],
+      [
+        62.0,
+        49.0,
+        "répondre à un ami",
+        "reply to a friend",
+        "💬",
+        "I'm fine, thanks. And you?",
+        "Je vais bien, merci. Et toi ?"
+      ],
+      [
+        21.0,
+        72.0,
+        "la gourde",
+        "the water bottle",
+        "💧",
+        "I brought my water bottle.",
+        "J’ai apporté ma gourde."
+      ],
+      [
+        11.0,
+        67.0,
+        "le cartable rose",
+        "the pink backpack",
+        "🎒",
+        "I like your backpack.",
+        "J’aime ton cartable."
+      ],
+      [
+        87.0,
+        74.0,
+        "le cartable bleu",
+        "the blue backpack",
+        "🎒",
+        "My backpack is blue.",
+        "Mon cartable est bleu."
+      ],
+      [
+        89.0,
+        17.0,
+        "le drapeau",
+        "the flag",
+        "🇬🇦",
+        "That's the Gabonese flag.",
+        "C’est le drapeau gabonais."
+      ]
+    ]
+  },
+  {
+    "id": "everyday-settable",
+    "sheet": "atlas-everyday",
+    "panel": 2,
+    "group": "kitchen",
+    "category": "kitchen",
+    "title": "Let's set the table",
+    "fr": "Mettons la table",
+    "icon": "🍽️",
+    "objects": [
+      [
+        45.0,
+        64.0,
+        "l'assiette",
+        "the plate",
+        "🍽️",
+        "Put the plate on the table.",
+        "Pose l’assiette sur la table."
+      ],
+      [
+        27.0,
+        78.0,
+        "la fourchette",
+        "the fork",
+        "🍴",
+        "Pass me the fork, please.",
+        "Passe-moi la fourchette, s’il te plaît."
+      ],
+      [
+        48.0,
+        82.0,
+        "le verre",
+        "the glass",
+        "🥛",
+        "Would you like some water?",
+        "Veux-tu de l’eau ?"
+      ],
+      [
+        71.0,
+        82.0,
+        "la serviette de table",
+        "the napkin",
+        "🧻",
+        "Here is your napkin.",
+        "Voici ta serviette."
+      ],
+      [
+        84.0,
+        54.0,
+        "la marmite",
+        "the cooking pot",
+        "🍲",
+        "Dinner is ready.",
+        "Le dîner est prêt."
+      ],
+      [
+        87.0,
+        73.0,
+        "la banane",
+        "the banana",
+        "🍌",
+        "Enjoy your meal!",
+        "Bon appétit !"
+      ]
+    ]
+  },
+  {
+    "id": "everyday-shopping",
+    "sheet": "atlas-everyday",
+    "panel": 3,
+    "group": "outside",
+    "category": "market",
+    "title": "May I buy some bread?",
+    "fr": "Puis-je acheter du pain ?",
+    "icon": "🛍️",
+    "objects": [
+      [
+        16.0,
+        57.0,
+        "le pain",
+        "the bread",
+        "🥖",
+        "I'd like some bread, please.",
+        "Je voudrais du pain, s’il vous plaît."
+      ],
+      [
+        44.0,
+        51.0,
+        "la brique de lait",
+        "the carton of milk",
+        "🥛",
+        "How much is the milk?",
+        "Combien coûte le lait ?"
+      ],
+      [
+        18.0,
+        77.0,
+        "les œufs",
+        "the eggs",
+        "🥚",
+        "I'll take six eggs.",
+        "Je vais prendre six œufs."
+      ],
+      [
+        51.0,
+        64.0,
+        "les oranges",
+        "the oranges",
+        "🍊",
+        "These oranges look fresh.",
+        "Ces oranges ont l’air fraîches."
+      ],
+      [
+        59.0,
+        47.0,
+        "les pièces",
+        "the coins",
+        "🪙",
+        "Here is the money.",
+        "Voici l’argent."
+      ],
+      [
+        84.0,
+        81.0,
+        "le sac de courses",
+        "the shopping bag",
+        "🛍️",
+        "Put the bread in my bag, please.",
+        "Mettez le pain dans mon sac, s’il vous plaît."
+      ],
+      [
+        30.0,
+        22.0,
+        "la vendeuse",
+        "the shopkeeper",
+        "👩",
+        "Thank you. See you next time!",
+        "Merci. À la prochaine !"
+      ]
+    ]
+  },
+  {
+    "id": "everyday-night",
+    "sheet": "atlas-everyday",
+    "panel": 4,
+    "group": "routine",
+    "category": "bedroom",
+    "title": "Sweet dreams!",
+    "fr": "Fais de beaux rêves !",
+    "icon": "🌙",
+    "objects": [
+      [
+        13.0,
+        27.0,
+        "la lampe de chevet",
+        "the bedside lamp",
+        "💡",
+        "Turn off the lamp, please.",
+        "Éteins la lampe, s’il te plaît."
+      ],
+      [
+        14.0,
+        52.0,
+        "le réveil",
+        "the alarm clock",
+        "⏰",
+        "Set the alarm for six.",
+        "Règle le réveil sur six heures."
+      ],
+      [
+        46.0,
+        50.0,
+        "le livre",
+        "the book",
+        "📖",
+        "I'm reading before bed.",
+        "Je lis avant de dormir."
+      ],
+      [
+        76.0,
+        43.0,
+        "l'oreiller",
+        "the pillow",
+        "🛏️",
+        "My pillow is soft.",
+        "Mon oreiller est doux."
+      ],
+      [
+        78.0,
+        76.0,
+        "la couverture",
+        "the blanket",
+        "🛌",
+        "Pull up the blanket.",
+        "Remonte la couverture."
+      ],
+      [
+        20.0,
+        87.0,
+        "les pantoufles",
+        "the slippers",
+        "🥿",
+        "Take off your slippers.",
+        "Enlève tes pantoufles."
+      ],
+      [
+        89.0,
+        7.0,
+        "la lune",
+        "the moon",
+        "🌙",
+        "The moon is shining.",
+        "La lune brille."
+      ]
+    ]
+  },
+  {
+    "id": "everyday-workspace",
+    "sheet": "atlas-everyday",
+    "panel": 5,
+    "group": "digital",
+    "category": "digital",
+    "title": "My workspace",
+    "fr": "Mon espace de travail",
+    "icon": "💻",
+    "objects": [
+      [
+        50.0,
+        34.0,
+        "l'ordinateur portable",
+        "the laptop",
+        "💻",
+        "Open your laptop.",
+        "Ouvre ton ordinateur portable."
+      ],
+      [
+        49.0,
+        53.0,
+        "le clavier",
+        "the keyboard",
+        "⌨️",
+        "Type your name.",
+        "Tape ton prénom."
+      ],
+      [
+        78.0,
+        50.0,
+        "la souris",
+        "the mouse",
+        "🖱️",
+        "Click the mouse.",
+        "Clique avec la souris."
+      ],
+      [
+        79.0,
+        27.0,
+        "le casque audio",
+        "the headphones",
+        "🎧",
+        "Put on your headphones.",
+        "Mets ton casque."
+      ],
+      [
+        28.0,
+        67.0,
+        "le cahier",
+        "the notebook",
+        "📒",
+        "Open your notebook.",
+        "Ouvre ton cahier."
+      ],
+      [
+        57.0,
+        67.0,
+        "le crayon",
+        "the pencil",
+        "✏️",
+        "Use your pencil.",
+        "Utilise ton crayon."
+      ],
+      [
+        11.0,
+        22.0,
+        "la plante",
+        "the plant",
+        "🪴",
+        "Water the plant.",
+        "Arrose la plante."
+      ]
+    ]
   }
 ];
 export const atlasScenes={
@@ -4261,6 +4684,42 @@ export const atlasScenes={
     5,
     3,
     2
+  ],
+  "everyday-goodbye": [
+    "atlas-everyday",
+    0,
+    3,
+    2
+  ],
+  "everyday-schoolhello": [
+    "atlas-everyday",
+    1,
+    3,
+    2
+  ],
+  "everyday-settable": [
+    "atlas-everyday",
+    2,
+    3,
+    2
+  ],
+  "everyday-shopping": [
+    "atlas-everyday",
+    3,
+    3,
+    2
+  ],
+  "everyday-night": [
+    "atlas-everyday",
+    4,
+    3,
+    2
+  ],
+  "everyday-workspace": [
+    "atlas-everyday",
+    5,
+    3,
+    2
   ]
 };
 export const sceneGroups=[
@@ -4328,5 +4787,10 @@ export const sceneGroups=[
     "social",
     "🤝",
     "Ensemble & en famille"
+  ],
+  [
+    "greetings",
+    "👋",
+    "Bonjour et au revoir"
   ]
 ];

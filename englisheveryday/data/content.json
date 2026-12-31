@@ -204,6 +204,12 @@
       "name": "Mes loisirs et passions",
       "icon": "🎨",
       "subtitle": "Lire, dessiner, chanter, photographier"
+    },
+    {
+      "id": "farewells",
+      "name": "Au revoir et souhaits",
+      "icon": "👋",
+      "subtitle": "Dire au revoir, prendre congé, souhaiter le meilleur"
     }
   ],
   "items": [
@@ -36053,6 +36059,2094 @@
       "kind": "word",
       "level": 2,
       "icon": "🔢"
+    },
+    {
+      "id": "v15-a5bf6769cf28bd65",
+      "category": "farewells",
+      "fr": "Au revoir !",
+      "en": "Goodbye!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-55be03768a550702",
+      "category": "farewells",
+      "fr": "Salut, à plus !",
+      "en": "Bye, see you!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-cbe8608da38a6de9",
+      "category": "farewells",
+      "fr": "À bientôt !",
+      "en": "See you soon!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-030e834fbbaab0a2",
+      "category": "farewells",
+      "fr": "À demain !",
+      "en": "See you tomorrow!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-bbaea7fe5ecc1971",
+      "category": "farewells",
+      "fr": "À demain matin !",
+      "en": "See you tomorrow morning!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-028a709f1039de2b",
+      "category": "farewells",
+      "fr": "À tout à l'heure !",
+      "en": "See you later!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b6b28aed291cf876",
+      "category": "farewells",
+      "fr": "À cet après-midi !",
+      "en": "See you this afternoon!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-3623ef47d71c97c3",
+      "category": "farewells",
+      "fr": "À ce soir !",
+      "en": "See you tonight!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-342fd51d1440c9fa",
+      "category": "farewells",
+      "fr": "À la prochaine !",
+      "en": "See you next time!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a43b92960cd2803e",
+      "category": "farewells",
+      "fr": "À lundi !",
+      "en": "See you on Monday!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fc6bbeb455fd1b17",
+      "category": "farewells",
+      "fr": "À la semaine prochaine !",
+      "en": "See you next week!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ea2283ce19c31742",
+      "category": "farewells",
+      "fr": "À dans deux jours !",
+      "en": "See you in two days!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-57ade59cb221a38c",
+      "category": "farewells",
+      "fr": "Je dois y aller.",
+      "en": "I have to go.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-1ce4af3c12d7a64d",
+      "category": "farewells",
+      "fr": "Il est temps de partir.",
+      "en": "It's time to go.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ba2ac03c0c11b3e1",
+      "category": "farewells",
+      "fr": "On se voit plus tard.",
+      "en": "I'll see you later.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c5baac35b020f7ee",
+      "category": "farewells",
+      "fr": "Je te laisse maintenant.",
+      "en": "I'll let you go now.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f9c2f684c62c1cda",
+      "category": "farewells",
+      "fr": "Je rentre à la maison.",
+      "en": "I'm going home.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2036076d4f2bd07e",
+      "category": "farewells",
+      "fr": "Rentre bien !",
+      "en": "Get home safely!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e10e78f2be57274d",
+      "category": "farewells",
+      "fr": "Prends soin de toi !",
+      "en": "Take care!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d77463a423a77640",
+      "category": "farewells",
+      "fr": "Porte-toi bien !",
+      "en": "Take care of yourself!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b424bf90fe55abc3",
+      "category": "farewells",
+      "fr": "Bonne route !",
+      "en": "Drive safely!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-08272f367cdcf104",
+      "category": "farewells",
+      "fr": "Bon voyage !",
+      "en": "Have a safe trip!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c48e627c992497c7",
+      "category": "farewells",
+      "fr": "Bon retour à la maison !",
+      "en": "Have a safe journey home!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e63d084dc6a9e061",
+      "category": "farewells",
+      "fr": "Bonne journée !",
+      "en": "Have a nice day!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-17a93bfa81b19d35",
+      "category": "farewells",
+      "fr": "Passe une merveilleuse journée !",
+      "en": "Have a wonderful day!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-57c4bc7982b2295f",
+      "category": "farewells",
+      "fr": "Bonne soirée !",
+      "en": "Have a lovely evening!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-4dcaf46de7e12787",
+      "category": "farewells",
+      "fr": "Bonne nuit !",
+      "en": "Good night!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-26ea402daf5d459e",
+      "category": "farewells",
+      "fr": "Dors bien !",
+      "en": "Sleep well!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-5265c2937fe7a902",
+      "category": "farewells",
+      "fr": "Fais de beaux rêves !",
+      "en": "Sweet dreams!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-16e9700456d8bb6b",
+      "category": "farewells",
+      "fr": "Bon week-end !",
+      "en": "Have a great weekend!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a3351d4a3afe7b13",
+      "category": "farewells",
+      "fr": "Bonnes vacances !",
+      "en": "Enjoy your holidays!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-db9f3dfad5a75528",
+      "category": "farewells",
+      "fr": "Profite bien de tes vacances.",
+      "en": "Enjoy your vacation.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0a4aec7dcc4c619a",
+      "category": "farewells",
+      "fr": "Amuse-toi bien !",
+      "en": "Have fun!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-5f5257c4842ee4e4",
+      "category": "farewells",
+      "fr": "Bonne chance !",
+      "en": "Good luck!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-6eed90101c0bc013",
+      "category": "farewells",
+      "fr": "Bon courage !",
+      "en": "You've got this!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fb8ce26700322709",
+      "category": "farewells",
+      "fr": "Bonne continuation !",
+      "en": "All the best!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2da33359f8e26dfd",
+      "category": "farewells",
+      "fr": "Bon travail !",
+      "en": "Have a good day at work!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-496a085688f51cfb",
+      "category": "farewells",
+      "fr": "Bonne rentrée !",
+      "en": "Enjoy the new school year!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c507f5119a04946e",
+      "category": "farewells",
+      "fr": "Bon appétit !",
+      "en": "Enjoy your meal!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9619f90582fd53e5",
+      "category": "farewells",
+      "fr": "Bon rétablissement !",
+      "en": "Get well soon!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-4e9ca49e220d7a77",
+      "category": "farewells",
+      "fr": "Reviens vite !",
+      "en": "Come back soon!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-6aa0f826b3e20b4a",
+      "category": "farewells",
+      "fr": "Repose-toi bien !",
+      "en": "Get some rest!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b1994dfb9dd4737e",
+      "category": "farewells",
+      "fr": "On reste en contact.",
+      "en": "Let's keep in touch.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-685981526e80f87f",
+      "category": "farewells",
+      "fr": "Appelle-moi quand tu arrives.",
+      "en": "Call me when you arrive.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-7dd96fdcc1f32793",
+      "category": "farewells",
+      "fr": "Fais-moi signe quand tu rentres.",
+      "en": "Let me know when you get home.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-1eea2abb46d5a40b",
+      "category": "farewells",
+      "fr": "Merci d'être passé !",
+      "en": "Thanks for stopping by!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-53fc7378f88767b5",
+      "category": "farewells",
+      "fr": "Merci d'être venu !",
+      "en": "Thanks for coming!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-3814dc9598a8507a",
+      "category": "farewells",
+      "fr": "Ravi de t'avoir rencontré !",
+      "en": "Nice meeting you!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-14433db60cd6ff95",
+      "category": "farewells",
+      "fr": "C'était agréable de te voir.",
+      "en": "It was nice seeing you.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-21d37cbe44eb2615",
+      "category": "farewells",
+      "fr": "C'était un plaisir de passer du temps avec toi.",
+      "en": "It was lovely spending time with you.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d62ecf0b94dcf221",
+      "category": "farewells",
+      "fr": "Salue ta famille de ma part.",
+      "en": "Say hello to your family for me.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-01b5c8f7c92bddac",
+      "category": "farewells",
+      "fr": "Embrasse les enfants de ma part.",
+      "en": "Give the children a hug from me.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-5fba963b2d0db12f",
+      "category": "farewells",
+      "fr": "On se retrouve à la maison.",
+      "en": "I'll see you at home.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-344d840c65851a9b",
+      "category": "farewells",
+      "fr": "On se retrouve après les cours.",
+      "en": "See you after class.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e6432faea61eef1b",
+      "category": "farewells",
+      "fr": "On se dit à demain ?",
+      "en": "See you tomorrow, then?",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-7417ba9c63df9c9b",
+      "category": "farewells",
+      "fr": "N'oublie pas de m'écrire.",
+      "en": "Don't forget to write to me.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-5fc07695cf05aa5d",
+      "category": "farewells",
+      "fr": "À très vite, mon ami !",
+      "en": "See you very soon, my friend!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-4e11089c7e7e9404",
+      "category": "farewells",
+      "fr": "Je te souhaite une belle fin de journée.",
+      "en": "Enjoy the rest of your day.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c0c812e16f979bb4",
+      "category": "farewells",
+      "fr": "Que tout se passe bien pour toi !",
+      "en": "I hope everything goes well for you!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ebc42b633c4873e5",
+      "category": "farewells",
+      "fr": "On se voit au prochain cours.",
+      "en": "See you at the next lesson.",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0c3e259905f11660",
+      "category": "politeness",
+      "fr": "Bonjour, comment allez-vous ?",
+      "en": "Good morning, how are you?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d77a3f8b1de8db5c",
+      "category": "politeness",
+      "fr": "Salut, ça fait longtemps !",
+      "en": "Hi, long time no see!",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f309fbf04f48500c",
+      "category": "politeness",
+      "fr": "Salut, tu vas bien ?",
+      "en": "Hi, are you doing well?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-198375a2cc5397de",
+      "category": "politeness",
+      "fr": "Je vais très bien, merci.",
+      "en": "I'm very well, thank you.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-20cabf65d25bf3ce",
+      "category": "politeness",
+      "fr": "Pas trop mal, et toi ?",
+      "en": "Not too bad, and you?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-146e24a081f81651",
+      "category": "politeness",
+      "fr": "Merci, c'est gentil de demander.",
+      "en": "Thanks, that's kind of you to ask.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-17846c7b43a3c5bc",
+      "category": "politeness",
+      "fr": "Bienvenue parmi nous !",
+      "en": "Welcome to the group!",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c5aa7a060c5f3c6f",
+      "category": "politeness",
+      "fr": "Je suis heureux de te rencontrer.",
+      "en": "I'm happy to meet you.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-664ba472357f73ec",
+      "category": "politeness",
+      "fr": "Tu peux m'appeler par mon prénom.",
+      "en": "You can call me by my first name.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-35923172ebc1f97a",
+      "category": "politeness",
+      "fr": "Tu veux te joindre à nous ?",
+      "en": "Would you like to join us?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-dbc6d41ca43770cb",
+      "category": "politeness",
+      "fr": "Merci de m'avoir invité chez toi.",
+      "en": "Thanks for inviting me over.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-dc7d3f118e700dd6",
+      "category": "politeness",
+      "fr": "Je peux t'offrir quelque chose à boire ?",
+      "en": "Can I get you something to drink?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2676e078b496d27f",
+      "category": "politeness",
+      "fr": "Merci, je n'ai besoin de rien.",
+      "en": "Thank you, I don't need anything.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2fdef287b355487f",
+      "category": "politeness",
+      "fr": "Je ne voudrais pas te déranger.",
+      "en": "I don't want to bother you.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-28912ce1cfb52d60",
+      "category": "politeness",
+      "fr": "Je t'en prie, ne t'inquiète pas.",
+      "en": "Please don't worry.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-3e2ac8a63da26e70",
+      "category": "politeness",
+      "fr": "Je peux te demander un service ?",
+      "en": "Can I ask you a favour?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-57a42f9cc0fda8ba",
+      "category": "politeness",
+      "fr": "Merci de me l'avoir dit.",
+      "en": "Thanks for telling me.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-5992e4e54fec5e6f",
+      "category": "politeness",
+      "fr": "Je te remercie sincèrement.",
+      "en": "Thank you so much.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-10a2200e26327ad4",
+      "category": "politeness",
+      "fr": "Désolé, je me suis trompé de personne.",
+      "en": "Sorry, I mistook you for someone else.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-8db7a82d3502b018",
+      "category": "politeness",
+      "fr": "Pardon de vous avoir fait attendre.",
+      "en": "Sorry to keep you waiting.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ba82ebcd6a4c37d4",
+      "category": "politeness",
+      "fr": "Je n'ai pas bien entendu, pourriez-vous répéter ?",
+      "en": "I didn't hear you clearly, could you repeat that?",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-203d3a29a80031a8",
+      "category": "politeness",
+      "fr": "C'est très aimable de votre part.",
+      "en": "That's very kind of you.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b9af610da9a11499",
+      "category": "politeness",
+      "fr": "Merci d'avoir partagé avec moi.",
+      "en": "Thank you for sharing with me.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9357da9dcc382532",
+      "category": "politeness",
+      "fr": "Je vais te laisser tranquille.",
+      "en": "I'll leave you alone.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-083ba794cea45dc4",
+      "category": "politeness",
+      "fr": "C'est à ton tour, je t'en prie.",
+      "en": "It's your turn, go ahead.",
+      "icon": "🤝",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d8a4e46498a0070a",
+      "category": "school",
+      "fr": "Le devoir est pour avant demain.",
+      "en": "The homework needs to be done by tomorrow.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-804707d31139f889",
+      "category": "school",
+      "fr": "Le devoir est à rendre demain.",
+      "en": "The assignment is due tomorrow.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0a075c498699fb02",
+      "category": "school",
+      "fr": "Je fais mes devoirs avant de jouer.",
+      "en": "I do my homework before playing.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-cb8f3c0cea878ca4",
+      "category": "school",
+      "fr": "J'ai fini mes devoirs d'anglais.",
+      "en": "I've finished my English homework.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-8a01fa8422332bba",
+      "category": "school",
+      "fr": "Je n'ai pas compris la dernière phrase.",
+      "en": "I didn't understand the last sentence.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2b3457a64d4a2f0d",
+      "category": "school",
+      "fr": "Je peux refaire le test ?",
+      "en": "Can I take the test again?",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e1e151f8811e097e",
+      "category": "school",
+      "fr": "Je vais apprendre ce mot ce soir.",
+      "en": "I'm going to learn this word tonight.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-dc32fd072b728cc2",
+      "category": "school",
+      "fr": "Peux-tu m'expliquer le devoir ?",
+      "en": "Can you explain the homework to me?",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ef973b1e34379bc1",
+      "category": "school",
+      "fr": "On se corrige l'un l'autre.",
+      "en": "Let's correct each other's work.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-6744b3c3bc753abe",
+      "category": "school",
+      "fr": "Je suis prêt pour le prochain cours.",
+      "en": "I'm ready for the next lesson.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-92c3390c4170542e",
+      "category": "school",
+      "fr": "Je vais emprunter ta règle.",
+      "en": "I'm going to borrow your ruler.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9e24438460068782",
+      "category": "school",
+      "fr": "J'ai rangé mes affaires dans mon cartable.",
+      "en": "I packed my things in my schoolbag.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ae96835b115beb5c",
+      "category": "school",
+      "fr": "Je voudrais participer au jeu.",
+      "en": "I'd like to join the game.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-027e4011b9883a5f",
+      "category": "school",
+      "fr": "On s'entraîne à parler anglais ensemble.",
+      "en": "Let's practise speaking English together.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2d6a4baf48ab510d",
+      "category": "school",
+      "fr": "Il faut écouter avant de répondre.",
+      "en": "We need to listen before answering.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-6523bd6a5e14a113",
+      "category": "school",
+      "fr": "Je ne connais pas ce mot.",
+      "en": "I don't know this word.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-cf57947d34409aff",
+      "category": "school",
+      "fr": "Je vais le chercher dans le dictionnaire.",
+      "en": "I'll look it up in the dictionary.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f473f0bd4db09f13",
+      "category": "school",
+      "fr": "J'ai appris un mot de plus.",
+      "en": "I've learned one more word.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-cf91bd6fc8d9c258",
+      "category": "digital",
+      "fr": "le tapis de souris",
+      "en": "the mouse pad",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-4611f0ca3781fd89",
+      "category": "digital",
+      "fr": "le câble de charge",
+      "en": "the charging cable",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-654b7246682e6cae",
+      "category": "digital",
+      "fr": "le port USB",
+      "en": "the USB port",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-fadc7a3d07b0896a",
+      "category": "digital",
+      "fr": "le chargeur de tablette",
+      "en": "the tablet charger",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-0c4304582fa33a03",
+      "category": "digital",
+      "fr": "la batterie externe",
+      "en": "the power bank",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-093f9b6ae531c4b9",
+      "category": "digital",
+      "fr": "le clic droit",
+      "en": "the right click",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-7e60660d34ffe849",
+      "category": "digital",
+      "fr": "le clic gauche",
+      "en": "the left click",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-bacda23fe0d364e3",
+      "category": "digital",
+      "fr": "le curseur",
+      "en": "the cursor",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-8be2242e264e84e5",
+      "category": "digital",
+      "fr": "le clavier sans fil",
+      "en": "the wireless keyboard",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-83bab7ba8345501a",
+      "category": "digital",
+      "fr": "le raccourci",
+      "en": "the shortcut",
+      "icon": "📱",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-f56fb0555ef1cbc8",
+      "category": "digital",
+      "fr": "Clique sur le bouton bleu.",
+      "en": "Click the blue button.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-36984fb0e0f23be4",
+      "category": "digital",
+      "fr": "Double-clique sur l'icône.",
+      "en": "Double-click the icon.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-29f98e9955eba44c",
+      "category": "digital",
+      "fr": "Déplace la souris vers la gauche.",
+      "en": "Move the mouse to the left.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-4d53effd71fd7b93",
+      "category": "digital",
+      "fr": "Écris ton nom au clavier.",
+      "en": "Type your name on the keyboard.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9af360259a05b308",
+      "category": "digital",
+      "fr": "Le clavier ne répond plus.",
+      "en": "The keyboard isn't responding.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a89e5b2be6564701",
+      "category": "digital",
+      "fr": "Mon écran est trop lumineux.",
+      "en": "My screen is too bright.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-5093e99b9f4fdeba",
+      "category": "digital",
+      "fr": "Baisse la luminosité, s'il te plaît.",
+      "en": "Turn down the brightness, please.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e95bcb68c32ac410",
+      "category": "digital",
+      "fr": "Passe en mode sombre.",
+      "en": "Switch to dark mode.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a14ebfc9fce4e42b",
+      "category": "digital",
+      "fr": "Je n'ai plus de batterie.",
+      "en": "My battery is dead.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-940597d99fd6f252",
+      "category": "digital",
+      "fr": "Prête-moi ton chargeur.",
+      "en": "Lend me your charger.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-8264a5e39c9356ef",
+      "category": "digital",
+      "fr": "Il n'y a plus de connexion Internet.",
+      "en": "There's no internet connection.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ad6503a0e4004bdd",
+      "category": "digital",
+      "fr": "Nous sommes sur le même Wi-Fi.",
+      "en": "We're on the same Wi-Fi network.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-634fc398b9449569",
+      "category": "digital",
+      "fr": "Je vais activer le mode avion.",
+      "en": "I'm going to turn on airplane mode.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-da91d25b46cf991d",
+      "category": "digital",
+      "fr": "J'ai installé l'application.",
+      "en": "I've installed the app.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fbc94c74aca677c3",
+      "category": "digital",
+      "fr": "Je peux apprendre sans Internet.",
+      "en": "I can learn without the internet.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fedaa20819bd440d",
+      "category": "digital",
+      "fr": "Enregistre mon travail.",
+      "en": "Save my work.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b1e25f38b8e4edc5",
+      "category": "digital",
+      "fr": "Ferme l'application et rouvre-la.",
+      "en": "Close the app and open it again.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ab709bb807aa790e",
+      "category": "digital",
+      "fr": "J'ai oublié mon mot de passe.",
+      "en": "I've forgotten my password.",
+      "icon": "📱",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-6dbad8c676a33fdb",
+      "category": "home",
+      "fr": "Je vais ouvrir les rideaux.",
+      "en": "I'm going to open the curtains.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ae6017895618755b",
+      "category": "home",
+      "fr": "Ferme doucement la porte.",
+      "en": "Close the door gently.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0673001deca3e9bb",
+      "category": "home",
+      "fr": "Ne laisse pas la porte ouverte.",
+      "en": "Don't leave the door open.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-28111050e40a7dc4",
+      "category": "home",
+      "fr": "Le courant est revenu.",
+      "en": "The power is back on.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-34b5acda0f9a704a",
+      "category": "home",
+      "fr": "Il y a une coupure de courant.",
+      "en": "There's a power cut.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f88d2c05283637d4",
+      "category": "home",
+      "fr": "Où as-tu mis les clés ?",
+      "en": "Where did you put the keys?",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c8455588fad82a99",
+      "category": "home",
+      "fr": "Elles sont sur la table du salon.",
+      "en": "They're on the living room table.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-83f9e43c08fae1a4",
+      "category": "home",
+      "fr": "Je vais ranger mes chaussures.",
+      "en": "I'm going to put my shoes away.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a08b367994a56764",
+      "category": "home",
+      "fr": "Aide-moi à porter ce carton.",
+      "en": "Help me carry this box.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-112c317ca965709f",
+      "category": "home",
+      "fr": "Vas-y doucement avec ce verre.",
+      "en": "Be careful with that glass.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9336231278c08613",
+      "category": "home",
+      "fr": "Le sol est encore mouillé.",
+      "en": "The floor is still wet.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fc537cae7ad05a92",
+      "category": "home",
+      "fr": "Je vais balayer la cour.",
+      "en": "I'm going to sweep the yard.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b74d8113de8c8b55",
+      "category": "home",
+      "fr": "Je nettoie après avoir mangé.",
+      "en": "I clean up after eating.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-29ea129c24567c45",
+      "category": "home",
+      "fr": "J'ai besoin d'un torchon propre.",
+      "en": "I need a clean dishcloth.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-8778e420febbb16a",
+      "category": "home",
+      "fr": "On va mettre la maison en ordre.",
+      "en": "Let's tidy up the house.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0eb6ec3b92144a10",
+      "category": "food",
+      "fr": "Je voudrais un peu plus de riz.",
+      "en": "I'd like a little more rice.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9a98038544a5aced",
+      "category": "food",
+      "fr": "Je n'ai pas très faim ce matin.",
+      "en": "I'm not very hungry this morning.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d6eb0823850d4a26",
+      "category": "food",
+      "fr": "Je préfère le poulet au poisson.",
+      "en": "I prefer chicken to fish.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e1ba3489d4867d5b",
+      "category": "food",
+      "fr": "Peux-tu couper ma banane en deux ?",
+      "en": "Can you cut my banana in half?",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f43e3bf4734d2566",
+      "category": "food",
+      "fr": "Il ne reste plus de lait.",
+      "en": "There's no milk left.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-15baba978b8192ce",
+      "category": "food",
+      "fr": "On se partage le dernier morceau ?",
+      "en": "Shall we share the last piece?",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fbe5c2da14b1dd71",
+      "category": "food",
+      "fr": "Mange pendant que c'est chaud.",
+      "en": "Eat while it's still hot.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-cebc21a1d4bae1ae",
+      "category": "food",
+      "fr": "Attention, la marmite est chaude.",
+      "en": "Careful, the pot is hot.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c7b25e393fa9e187",
+      "category": "food",
+      "fr": "Je vais me servir de l'eau.",
+      "en": "I'm going to pour myself some water.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9656a2d2495deb5b",
+      "category": "food",
+      "fr": "J'ai renversé mon jus.",
+      "en": "I spilled my juice.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-8c60c0329fde7d75",
+      "category": "food",
+      "fr": "Je vais essuyer la table.",
+      "en": "I'll wipe the table.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-4d7fa88dbfa8adf4",
+      "category": "food",
+      "fr": "Merci, c'était très bon.",
+      "en": "Thank you, that was delicious.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b3b12846fd63e195",
+      "category": "food",
+      "fr": "Tu en veux un peu ?",
+      "en": "Would you like some?",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a54f9e50bfb8fadc",
+      "category": "food",
+      "fr": "Je te garde une part.",
+      "en": "I'll save you a piece.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d94b572fbdfd900c",
+      "category": "family",
+      "fr": "Papa, peux-tu venir m'aider ?",
+      "en": "Dad, can you come and help me?",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-80bd72ee474f6766",
+      "category": "family",
+      "fr": "Maman, viens voir ce que j'ai appris !",
+      "en": "Mom, come and see what I've learned!",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d355c1c8ac6cef81",
+      "category": "family",
+      "fr": "On joue à deux ?",
+      "en": "Shall we play together?",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-09b9e5b3d0f981ae",
+      "category": "family",
+      "fr": "Tu me poses la première question.",
+      "en": "You ask me the first question.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e346fbdeecea0c84",
+      "category": "family",
+      "fr": "Maintenant, c'est à toi de répondre.",
+      "en": "Now it's your turn to answer.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-55e099b11f81db28",
+      "category": "family",
+      "fr": "Attends, je cherche le mot.",
+      "en": "Wait, I'm looking up the word.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f359b0ca1c38e18a",
+      "category": "family",
+      "fr": "Je vais te montrer comment on le dit.",
+      "en": "I'll show you how to say it.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-efbdd798e963680e",
+      "category": "family",
+      "fr": "Essaie de répéter après moi.",
+      "en": "Try repeating after me.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c10734a24835252c",
+      "category": "family",
+      "fr": "On a appris le même mot !",
+      "en": "We've learned the same word!",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b20e0e32c2e5c9ef",
+      "category": "family",
+      "fr": "Je suis content de jouer avec toi.",
+      "en": "I'm happy to play with you.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f546521c5e77b1da",
+      "category": "family",
+      "fr": "Je vais aider mon petit frère.",
+      "en": "I'm going to help my little brother.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-8fc06f77c11d6bf0",
+      "category": "family",
+      "fr": "Je vais aider ma petite sœur à mettre ses chaussures.",
+      "en": "I'm going to help my little sister put on her shoes.",
+      "icon": "👨‍👩‍👧‍👦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0613e356bd377fb6",
+      "category": "farewells",
+      "fr": "dire au revoir",
+      "en": "say goodbye",
+      "icon": "👋",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-69efbb20ac677117",
+      "category": "farewells",
+      "fr": "Au revoir, maman !",
+      "en": "Goodbye, Mom!",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-cbc66b2354610479",
+      "category": "farewells",
+      "fr": "faire signe de la main",
+      "en": "wave",
+      "icon": "👋",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-996736b100973418",
+      "category": "farewells",
+      "fr": "le cartable",
+      "en": "the backpack",
+      "icon": "🎒",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-113a229d7cdfd791",
+      "category": "farewells",
+      "fr": "N’oublie pas ton cartable.",
+      "en": "Don't forget your backpack.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-26be0819f3feb7f2",
+      "category": "farewells",
+      "fr": "les baskets",
+      "en": "the trainers",
+      "icon": "👟",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-d5f875957b4ed8db",
+      "category": "farewells",
+      "fr": "Mets tes baskets.",
+      "en": "Put on your trainers.",
+      "icon": "👟",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2dcca07a2ac51d66",
+      "category": "farewells",
+      "fr": "l'horloge",
+      "en": "the clock",
+      "icon": "🕒",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-875826de4dd0164d",
+      "category": "farewells",
+      "fr": "Il est temps de partir.",
+      "en": "It's time to leave.",
+      "icon": "🕒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b4111fe2891c2232",
+      "category": "farewells",
+      "fr": "le paillasson",
+      "en": "the doormat",
+      "icon": "🏡",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-71fe1d26d07005af",
+      "category": "farewells",
+      "fr": "Essuie tes pieds sur le paillasson.",
+      "en": "Wipe your feet on the mat.",
+      "icon": "🏡",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-0738a3eee0aa0ee6",
+      "category": "politeness",
+      "fr": "saluer",
+      "en": "say hello",
+      "icon": "👋",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-c0fab80e97495fe5",
+      "category": "politeness",
+      "fr": "Salut ! Comment vas-tu ?",
+      "en": "Hi! How are you?",
+      "icon": "👋",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-fe663f251f3cdc62",
+      "category": "politeness",
+      "fr": "répondre à un ami",
+      "en": "reply to a friend",
+      "icon": "💬",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-17e1342f22306885",
+      "category": "politeness",
+      "fr": "Je vais bien, merci. Et toi ?",
+      "en": "I'm fine, thanks. And you?",
+      "icon": "💬",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-59f7a38b4526a30c",
+      "category": "politeness",
+      "fr": "la gourde",
+      "en": "the water bottle",
+      "icon": "💧",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-f5b616d3816ba316",
+      "category": "politeness",
+      "fr": "J’ai apporté ma gourde.",
+      "en": "I brought my water bottle.",
+      "icon": "💧",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f1eaba377e467253",
+      "category": "politeness",
+      "fr": "le cartable rose",
+      "en": "the pink backpack",
+      "icon": "🎒",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-78bf3254118d8485",
+      "category": "politeness",
+      "fr": "J’aime ton cartable.",
+      "en": "I like your backpack.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-1d5c1143da4bee9c",
+      "category": "politeness",
+      "fr": "le cartable bleu",
+      "en": "the blue backpack",
+      "icon": "🎒",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-ade719635bfb3e3a",
+      "category": "politeness",
+      "fr": "Mon cartable est bleu.",
+      "en": "My backpack is blue.",
+      "icon": "🎒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-108770af2d4fbb2a",
+      "category": "politeness",
+      "fr": "le drapeau",
+      "en": "the flag",
+      "icon": "🇬🇦",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-453bea3c02d38f27",
+      "category": "politeness",
+      "fr": "C’est le drapeau gabonais.",
+      "en": "That's the Gabonese flag.",
+      "icon": "🇬🇦",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c198f65013cfbc0e",
+      "category": "kitchen",
+      "fr": "Pose l’assiette sur la table.",
+      "en": "Put the plate on the table.",
+      "icon": "🍽️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-ad23e4d2166dfcb7",
+      "category": "kitchen",
+      "fr": "Passe-moi la fourchette, s’il te plaît.",
+      "en": "Pass me the fork, please.",
+      "icon": "🍴",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-f0f8762696a31f1d",
+      "category": "kitchen",
+      "fr": "Veux-tu de l’eau ?",
+      "en": "Would you like some water?",
+      "icon": "🥛",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-7b281db9dbb63121",
+      "category": "kitchen",
+      "fr": "la serviette de table",
+      "en": "the napkin",
+      "icon": "🧻",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-9c843abddf70eaf6",
+      "category": "kitchen",
+      "fr": "Voici ta serviette.",
+      "en": "Here is your napkin.",
+      "icon": "🧻",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-a162e36bc475627c",
+      "category": "kitchen",
+      "fr": "Le dîner est prêt.",
+      "en": "Dinner is ready.",
+      "icon": "🍲",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-c3a2d75d3d611674",
+      "category": "kitchen",
+      "fr": "la banane",
+      "en": "the banana",
+      "icon": "🍌",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-40b22bb9d3456110",
+      "category": "kitchen",
+      "fr": "Bon appétit !",
+      "en": "Enjoy your meal!",
+      "icon": "🍌",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-b35062c931704527",
+      "category": "market",
+      "fr": "le pain",
+      "en": "the bread",
+      "icon": "🥖",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-4d3e3d75084326da",
+      "category": "market",
+      "fr": "Je voudrais du pain, s’il vous plaît.",
+      "en": "I'd like some bread, please.",
+      "icon": "🥖",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-521b99c64df81b5c",
+      "category": "market",
+      "fr": "la brique de lait",
+      "en": "the carton of milk",
+      "icon": "🥛",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-f04ea41d49d5894f",
+      "category": "market",
+      "fr": "Combien coûte le lait ?",
+      "en": "How much is the milk?",
+      "icon": "🥛",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-253b32bb4e9a00bb",
+      "category": "market",
+      "fr": "les œufs",
+      "en": "the eggs",
+      "icon": "🥚",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-703dfc9bc69491cd",
+      "category": "market",
+      "fr": "Je vais prendre six œufs.",
+      "en": "I'll take six eggs.",
+      "icon": "🥚",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-911fff8cd63ce59c",
+      "category": "market",
+      "fr": "les oranges",
+      "en": "the oranges",
+      "icon": "🍊",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-53109fedf486ed21",
+      "category": "market",
+      "fr": "Ces oranges ont l’air fraîches.",
+      "en": "These oranges look fresh.",
+      "icon": "🍊",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-27fd5b4a76790a66",
+      "category": "market",
+      "fr": "Voici l’argent.",
+      "en": "Here is the money.",
+      "icon": "🪙",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e8658b4e4c666728",
+      "category": "market",
+      "fr": "le sac de courses",
+      "en": "the shopping bag",
+      "icon": "🛍️",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-fa99191e7eee893e",
+      "category": "market",
+      "fr": "Mettez le pain dans mon sac, s’il vous plaît.",
+      "en": "Put the bread in my bag, please.",
+      "icon": "🛍️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-1b3b5220536344f2",
+      "category": "market",
+      "fr": "la vendeuse",
+      "en": "the shopkeeper",
+      "icon": "👩",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-9ac4e610e1543071",
+      "category": "market",
+      "fr": "Merci. À la prochaine !",
+      "en": "Thank you. See you next time!",
+      "icon": "👩",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-deb1380d68d6cb73",
+      "category": "bedroom",
+      "fr": "la lampe de chevet",
+      "en": "the bedside lamp",
+      "icon": "💡",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-6f5481390ac8ab57",
+      "category": "bedroom",
+      "fr": "Règle le réveil sur six heures.",
+      "en": "Set the alarm for six.",
+      "icon": "⏰",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-7cb5181a1730f775",
+      "category": "bedroom",
+      "fr": "le livre",
+      "en": "the book",
+      "icon": "📖",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-ce0ccddf7535ea3b",
+      "category": "bedroom",
+      "fr": "Je lis avant de dormir.",
+      "en": "I'm reading before bed.",
+      "icon": "📖",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-2c3533f2ca00d2f9",
+      "category": "bedroom",
+      "fr": "Enlève tes pantoufles.",
+      "en": "Take off your slippers.",
+      "icon": "🥿",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-07f3aed7569b9f97",
+      "category": "bedroom",
+      "fr": "La lune brille.",
+      "en": "The moon is shining.",
+      "icon": "🌙",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-833d07373a4ddaa6",
+      "category": "digital",
+      "fr": "Ouvre ton ordinateur portable.",
+      "en": "Open your laptop.",
+      "icon": "💻",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-e6e5a5de4d261682",
+      "category": "digital",
+      "fr": "Tape ton prénom.",
+      "en": "Type your name.",
+      "icon": "⌨️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-4d73749719fc35e9",
+      "category": "digital",
+      "fr": "Clique avec la souris.",
+      "en": "Click the mouse.",
+      "icon": "🖱️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-d9ee52a1366cd1b5",
+      "category": "digital",
+      "fr": "Mets ton casque.",
+      "en": "Put on your headphones.",
+      "icon": "🎧",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-280e075c71967598",
+      "category": "digital",
+      "fr": "le cahier",
+      "en": "the notebook",
+      "icon": "📒",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-b90ab6ae3be93838",
+      "category": "digital",
+      "fr": "Ouvre ton cahier.",
+      "en": "Open your notebook.",
+      "icon": "📒",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-9af2b6b0026c7cb7",
+      "category": "digital",
+      "fr": "le crayon",
+      "en": "the pencil",
+      "icon": "✏️",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-6e424795ccd5f8b4",
+      "category": "digital",
+      "fr": "Utilise ton crayon.",
+      "en": "Use your pencil.",
+      "icon": "✏️",
+      "kind": "phrase",
+      "level": 1
+    },
+    {
+      "id": "v15-07ec5cb7dbb77a71",
+      "category": "digital",
+      "fr": "la plante",
+      "en": "the plant",
+      "icon": "🪴",
+      "kind": "word",
+      "level": 1
+    },
+    {
+      "id": "v15-cc1d29cec2a03185",
+      "category": "digital",
+      "fr": "Arrose la plante.",
+      "en": "Water the plant.",
+      "icon": "🪴",
+      "kind": "phrase",
+      "level": 1
     }
   ],
   "verbs": [

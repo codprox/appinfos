@@ -2,7 +2,7 @@
   "id": "./",
   "name": "EnglishEveryday · L’anglais du quotidien",
   "short_name": "EnglishEveryday",
-  "description": "EnglishEveryday par EXPONENTIEL-GABON : 62 scènes illustrées pour apprendre l’anglais au quotidien, sans pression.",
+  "description": "EnglishEveryday par EXPONENTIEL-GABON : 68 scènes illustrées pour apprendre l’anglais au quotidien, sans pression.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
@@ -32,5 +32,11 @@
     "standalone",
     "minimal-ui"
   ],
-  "prefer_related_applications": false
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://codprox.github.io/appinfos/englisheveryday/manifest.webmanifest"
+    }
+  ]
 }

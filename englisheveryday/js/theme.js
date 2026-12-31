@@ -5,7 +5,7 @@ export function resolveTheme(mode, now=new Date(), systemDark=false){
  mode=themeMode(mode);
  if(mode!=='auto')return mode;
  const minutes=now.getHours()*60+now.getMinutes();
- return systemDark||minutes>=18*60+30||minutes<6*60?'dark':'light';
+ return minutes>=18*60||minutes<6*60?'dark':'light';
 }
 export function applyTheme(mode,doc=globalThis.document,now=new Date(),systemDark=globalThis.matchMedia?.('(prefers-color-scheme: dark)')?.matches||false){
  const actual=resolveTheme(mode,now,systemDark);

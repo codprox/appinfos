@@ -1,0 +1,66 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed() { return request.auth != null; }
+  function admin() { return signed() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+  function owned() { return signed() && resource.data.owner_uid == request.auth.uid; }
+  function publicCreate(id) {
+   return signed() && request.auth.token.firebase.sign_in_provider == 'anonymous'
+    && id.matches(request.auth.uid + '_[a-zA-Z0-9]{12,64}')
+    && request.resource.data.owner_uid == request.auth.uid
+    && request.resource.data.app_version is string && request.resource.data.app_version.size() <= 20
+    && request.resource.data.created_at == request.time;
+  }
+  function has(fields) { return request.resource.data.keys().hasOnly(fields) && request.resource.data.keys().hasAll(fields); }
+  function pending() { return request.resource.data.status == 'pending'; }
+  function moderation() {
+   return admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+    && request.resource.data.status in ['pending','accepted','rejected','completed'];
+  }
+  match /admins/{uid} {
+   // Grant from Firebase Console (trusted project owner), never client-side.
+   allow get: if signed() && request.auth.uid == uid && admin();
+   allow list, create, update, delete: if false;
+  }
+  match /feedbacks/{id} {
+   allow create: if publicCreate(id) && has(['owner_uid','app_version','created_at','status','rating','role','comment'])
+    && pending() && request.resource.data.rating is int && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+    && request.resource.data.role in ['parent','student','teacher','other']
+    && request.resource.data.comment is string && request.resource.data.comment.size() <= 500;
+   allow get: if admin() || owned();
+   allow list: if admin();
+   allow update: if moderation();
+   allow delete: if admin();
+  }
+  match /expression_requests/{id} {
+   allow create: if publicCreate(id) && has(['owner_uid','app_version','created_at','status','expression','normalized_text'])
+    && pending() && request.resource.data.expression is string && request.resource.data.expression.size() > 0 && request.resource.data.expression.size() <= 300
+    && request.resource.data.normalized_text is string && request.resource.data.normalized_text.size() <= 300;
+   allow get: if admin() || owned();
+   allow list: if admin();
+   allow update: if moderation();
+   allow delete: if admin();
+  }
+  match /suggestions/{id} {
+   allow create: if publicCreate(id) && has(['owner_uid','app_version','created_at','status','type','description'])
+    && pending() && request.resource.data.type in ['idea','error','scene','encouragement']
+    && request.resource.data.description is string && request.resource.data.description.size() > 0 && request.resource.data.description.size() <= 500;
+   allow get: if admin() || owned();
+   allow list: if admin();
+   allow update: if moderation();
+   allow delete: if admin();
+  }
+  match /usage_stats/{id} {
+   allow create: if publicCreate(id) && has(['owner_uid','app_version','created_at','date','module','event_type','count'])
+    && request.resource.data.date is string && request.resource.data.date.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}')
+    && request.resource.data.module in ['home','daily','explore','adventure','numbers','practice','verbs','favorites','resources','requests','house','together','real','missions','conversations','stories','builder','memory','everywhere','surprise','today','family','sandbox','greetings']
+    && request.resource.data.event_type in ['visits','games','installs']
+    && request.resource.data.count is int && request.resource.data.count >= 1 && request.resource.data.count <= 1000;
+   allow get: if admin() || owned();
+   allow list: if admin();
+   allow update: if false;
+   allow delete: if admin();
+  }
+  match /{document=**} {allow read, write: if false;}
+ }
+}

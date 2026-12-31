@@ -1,9 +1,9 @@
-/* Netlify-ready offline shell. Bump RELEASE when app files change. */
-const RELEASE='1.4.0';
+/* GitHub Pages-ready offline shell. Bump RELEASE when app files change. */
+const RELEASE='1.5.0';
 const scopePath=new URL(self.registration.scope).pathname;
 const prefix='english-everyday-scope-'+encodeURIComponent(scopePath)+'-';
 const CACHE=prefix+RELEASE;
-const CORE=['./','./index.html','./style.css','./theme.css','./js/theme.js','./js/numbers.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./js/app.js','./js/store.js','./data/content.json','./js/learning.js','./js/feature-data.js','./js/features.js','./js/media-store.js','./assets/house.png','./assets/life.png','./js/atlas-data.js','./assets/atlas-kitchen.webp','./assets/atlas-home.webp','./assets/atlas-school.webp','./assets/atlas-clothes.webp','./assets/atlas-outside.webp','./assets/atlas-devices.webp','./assets/atlas-routine.webp','./assets/atlas-college.webp','./assets/atlas-social.webp'];
+const CORE=['./','./index.html','./style.css','./theme.css','./js/theme.js','./js/numbers.js','./js/community.js','./js/firebase-config.js','./js/firebase-client.js','./js/community-store.js','./js/install.js','./js/extras.js','./js/scene-pack.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./js/app.js','./js/store.js','./data/content.json','./js/learning.js','./js/feature-data.js','./js/features.js','./js/media-store.js','./assets/house.png','./assets/life.png','./js/atlas-data.js','./assets/atlas-kitchen.webp','./assets/atlas-home.webp','./assets/atlas-school.webp','./assets/atlas-clothes.webp','./assets/atlas-outside.webp','./assets/atlas-devices.webp','./assets/atlas-routine.webp','./assets/atlas-college.webp','./assets/atlas-social.webp','./assets/atlas-everyday.webp'];
 const urls=CORE.map(p=>new URL(p,self.registration.scope).href);
 const coreSet=new Set(urls);
 const entry=new URL('./index.html',self.registration.scope).href;

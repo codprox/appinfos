@@ -14,7 +14,7 @@
     try {
       const raw=JSON.parse(localStorage.getItem('englishEveryday.v1')||'{}');
       const mode=raw.settings?.theme||'auto', now=new Date(), minutes=now.getHours()*60+now.getMinutes();
-      const dark=mode==='dark'||(mode!=='light'&&(matchMedia('(prefers-color-scheme: dark)').matches||minutes>=1110||minutes<360));
+      const dark=mode==='dark'||(mode!=='light'&&(minutes>=1080||minutes<360));
       document.documentElement.dataset.theme=dark?'dark':'light';
       document.documentElement.style.colorScheme=dark?'dark':'light';
       document.querySelector('meta[name="theme-color"]').content=dark?'#101b27':'#164e63';

@@ -1,7 +1,7 @@
 /* Local repository. Future API adapter can exchange the same schema_version 1 JSON.
    Child progress remains per profile; extensions are shared on this device. */
 const KEY='englishEveryday.v1';
-export const defaults=()=>({profile:'big',profiles:{small:{name:'Petit explorateur',favorites:[],known:[],seen:[],practice:0,correct:0},big:{name:'Grand explorateur',favorites:[],known:[],seen:[],practice:0,correct:0}},extensions:{categories:[],items:[],verbs:[],resources:[]},settings:{theme:'auto',accent:'en-US',rate:0.85,pin:'',external:false}});
+export const defaults=()=>({profile:'big',profiles:{small:{name:'Petit explorateur',favorites:[],known:[],seen:[],practice:0,correct:0},big:{name:'Grand explorateur',favorites:[],known:[],seen:[],practice:0,correct:0}},extensions:{categories:[],items:[],verbs:[],resources:[]},settings:{metricsConsent:false,theme:'auto',accent:'en-US',rate:0.85,pin:'',external:false}});
 export function load(){try{const raw=JSON.parse(localStorage.getItem(KEY)); if(!raw)return defaults(); const d=defaults();return {...d,...raw,profiles:{small:{...d.profiles.small,...raw.profiles?.small},big:{...d.profiles.big,...raw.profiles?.big}},extensions:{...d.extensions,...raw.extensions},settings:{...d.settings,...raw.settings}};}catch{return defaults();}}
 export function save(state){try{localStorage.setItem(KEY,JSON.stringify(state));return true;}catch{return false;}}
 export const normalize=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,"'").trim();
