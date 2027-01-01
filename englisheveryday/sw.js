@@ -1,5 +1,5 @@
 /* GitHub Pages-ready offline shell. Bump RELEASE when app files change. */
-const RELEASE='1.6.0';
+const RELEASE='1.6.1';
 const scopePath=new URL(self.registration.scope).pathname;
 const prefix='english-everyday-scope-'+encodeURIComponent(scopePath)+'-';
 const CACHE=prefix+RELEASE;

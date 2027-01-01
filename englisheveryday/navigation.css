@@ -119,3 +119,89 @@ button.speaking{outline:2px solid var(--teal);outline-offset:1px}
 .daily-count{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .daily-count .linkbtn{font-size:12px;padding:6px;min-height:40px}
 @media(max-width:380px){.daily-expressions .heading h2{font-size:18px}.daily-count{gap:2px}.daily-count .linkbtn{font-size:11px}}
+
+/* V1.6.1 — Numbers & Money only.
+   The implicit auto grid track inherited the intrinsic width of the price
+   shortcuts / form controls. Constrain the track, not the viewport or zoom. */
+.number-lab{
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ width:100%;
+ min-width:0;
+ max-width:100%;
+}
+.number-lab>:where(.panel,.quiz){
+ min-width:0;
+ width:100%;
+ box-sizing:border-box;
+}
+.number-lab .panel{max-width:100%}
+.number-lab .quiz{max-width:min(690px,100%)}
+.number-lab :where(.number-entry,.number-examples,#number-answer,.number-answer,.number-money,.fields,.fields label,.choices,.choice,.toggle-row,.quiz-footer,.feedback){
+ min-width:0;
+ max-width:100%;
+}
+.number-lab .number-entry{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) auto;
+ align-items:center;
+}
+.number-lab #number-input{
+ width:100%;
+ min-width:0;
+ max-width:100%;
+}
+.number-lab .number-examples{
+ display:flex;
+ flex-wrap:wrap;
+ overflow:visible;
+ gap:7px;
+ width:100%;
+}
+.number-lab .number-examples .pill{
+ flex:0 1 auto;
+ max-width:100%;
+ min-width:0;
+ white-space:normal;
+ overflow-wrap:anywhere;
+}
+.number-lab .number-game .fields{
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ width:100%;
+}
+.number-lab .number-game select{
+ display:block;
+ width:100%;
+ min-width:0;
+ max-width:100%;
+}
+.number-lab :where(.number-digit,.number-answer h2,.number-answer p,.number-money strong,.number-game h2,.choice,.feedback){
+ overflow-wrap:anywhere;
+ word-break:normal;
+}
+.number-lab :where(.btn,.choice){
+ min-width:0;
+ max-width:100%;
+ white-space:normal;
+}
+@media(max-width:730px){
+ .number-lab{gap:12px}
+ .number-lab>.panel,.number-lab>.quiz{padding:14px}
+ .number-lab .number-game .fields{grid-template-columns:minmax(0,1fr)}
+ .number-lab .number-entry{grid-template-columns:minmax(0,1fr)}
+ .number-lab .number-entry>.btn{width:100%}
+ .number-lab .number-examples .pill{min-height:42px}
+ .number-lab .number-answer{padding:12px}
+ .number-lab .number-money{padding:12px;margin-top:12px}
+ .number-lab .number-digit{font-size:clamp(22px,7vw,34px)}
+ .number-lab .number-answer h2{font-size:clamp(18px,5.2vw,24px)}
+ .number-lab .number-money strong{font-size:16px}
+ .number-lab :where(.toggle-row,.quiz-footer)>.btn{flex:1 1 112px}
+ .number-lab .number-game .choice{padding:12px}
+}
+@media(max-width:350px){
+ .number-lab>.panel,.number-lab>.quiz{padding:10px}
+ .number-lab .number-answer,.number-lab .number-money{padding:10px}
+ .number-lab .number-examples{gap:5px}
+ .number-lab .number-examples .pill{padding-inline:9px}
+}
