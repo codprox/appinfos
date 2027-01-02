@@ -1,10 +1,22 @@
-À propos d’ExoCut Pilot — Version 1.0.4
+À propos d’ExoCut Pilot — Version 1.0.9 — Virtual Studio & Faith Motion
 
 ExoCut Pilot est un éditeur vidéo de bureau développé par Exponentiel-GABON, dont la devise est « Nous créons l’avenir. ».
 
-Créé pour les enseignants, les développeurs, les vidéastes et les associations, il propose jusqu’à 30 pistes, un mixeur sonore, des outils CameraZoom, TutorielPilot, SmartMontage, SceneTemplates, effets, transitions et un export MP4.
+Créé pour les enseignants, les développeurs, les vidéastes, les associations, les entreprises et les communautés religieuses, il propose jusqu’à 30 pistes (10 vidéo, 10 texte et 10 audio), un mixeur sonore, CameraZoom, TutorielPilot, SmartMontage, StoryMaker, SceneTemplates, des effets, des transitions et l’export MP4.
 
-Le montage et l'export sont réalisés localement. Aucun compte utilisateur n’est nécessaire et aucun abonnement n’est exigé.
+Depuis la version 1.0.5, ExoCutPilot Titles constitue un studio intégré de création graphique : calques de texte, formes, images PNG/JPEG/WebP, SVG importés sous forme rasterisée, dégradés, animations, timeline par calque, images clés d’opacité et bibliothèque locale personnalisable. Les titres peuvent être déplacés et redimensionnés directement dans le lecteur ou ajustés dans l’inspecteur ; chaque texte et sous-titre reste éditable indépendamment.
+
+La version 1.0.9 enrichit la bibliothèque : 140 titres basiques historiques, 283 titres avancés (dont 60 religieux), 50 génériques animés, 36 plateaux virtuels, 108 habillages FX animés plus 24 illustrations historiques, et 160 préréglages de transition dont « Aucune ». La création de modèles personnalisés s’effectue dans Titles sans modifier les modèles originaux.
+
+Scènes — compositions rapides : Ouverture, Interlude, Clôture et Plateau. Les scènes peuvent être ajoutées sans découper les médias. Les plateaux virtuels encadrent le montage dans une véritable fenêtre transparente ; ils peuvent être appliqués à tout le film ou à une plage choisie. Les nouvelles compositions peuvent également être publiées localement.
+
+Chroma Key : suppression d’une couleur sélectionnée (vert, bleu, rouge, noir ou autre), réglage de la tolérance et de l’adoucissement, remplacement par une couleur, une image ou une vidéo sur une piste inférieure. L’incrustation est un traitement chromatique, non un détourage intelligent du sujet.
+
+Titres dynamiques : horloges et dates synchronisées avec le PC ou fixées manuellement, fils d’actualité défilants et données météo personnalisables. Une source TXT ou JSON locale peut être utilisée. L’accès facultatif à une API publique HTTPS est activé explicitement ; le dernier contenu disponible est figé au moment de l’export.
+
+PrivacyPilot : masquage local de zones sensibles (flou, mosaïque ou cache opaque, formes et images clés manuelles). Il ne supprime pas les informations de la vidéo source ; vérifier le rendu final avant publication.
+
+Le montage et l’export sont réalisés localement, gratuitement et sans filigrane imposé. Aucun compte utilisateur ni abonnement n’est exigé. Une connexion est uniquement nécessaire pour les téléchargements ou services en ligne explicitement choisis par l’utilisateur (sources de titres dynamiques, par exemple).
 
 Extensions facultatives : Frei0r (FX externes, selon build FFmpeg), dotLottie Web (prévisualisation vectorielle locale et capture fixe) et RNNoise (nettoyage via arnndn avec modèle externe). L’export des animations dotLottie complètes n’est pas encore intégré.
 

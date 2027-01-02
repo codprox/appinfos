@@ -1,13 +1,13 @@
 {
   "title": "ExoCut Pilot — Guide utilisateur",
-  "version": "1.0.4",
+  "version": "1.0.9",
   "language": "fr",
-  "updated": "2026-12-27",
-  "overview": "Montage vidéo local, gratuit et sans filigrane imposé. La création, la narration et l’export fonctionnent sans compte ni abonnement.",
+  "updated": "2027-01-02",
+  "overview": "Montage vidéo local, gratuit et sans filigrane imposé. Ce guide couvre l’interface horizontale, CapturePilot, PrivacyPilot, Titles, les scènes et plateaux virtuels, le Chroma Key, les packs FX, le mixage et l’export MP4. Les fonctions essentielles ne nécessitent ni compte ni abonnement.",
   "chapters": [
     {
       "title": "Créer et enregistrer un projet",
-      "content": "Depuis Bienvenue, choisir Montage libre, StoryMaker ou FormationPack. Sauvegarder avec Ctrl+S. Fermer le projet revient à l’accueil, Quitter ferme le logiciel après confirmation. La sauvegarde automatique aide à récupérer un montage après incident."
+      "content": "Depuis Bienvenue, choisir Montage libre, StoryMaker ou FormationPack. La barre horizontale sous les menus Fichier, Édition, Insertion, Animation, Affichage et Aide donne accès à Médias, Audio, Titres, Effets, Transitions, Packs FX, Studio+, Plugins, Pistes, Scènes et SmartMontage. La zone centrale réunit bibliothèque, lecteur et inspecteur. Sauvegarder avec Ctrl+S. Fermer le projet revient à l’accueil ; Quitter ferme le logiciel après confirmation. La sauvegarde automatique aide à récupérer un montage après incident."
     },
     {
       "title": "Importer et ranger les médias",
@@ -22,12 +22,56 @@
       "content": "Définir A et B, puis activer Boucle (L). Les poignées A et B sur la règle se tirent directement à la souris, ou s’ajustent avec les flèches du clavier (0,1 s ; Maj = 1 s). Un clip nouvellement sélectionné devient prioritaire sur une ancienne plage A/B lorsqu’on clique sur Boucle. CameraZoom Pilot offre entrée/maintien/sortie, entrée/coupe et sortie seule. Figer crée un PNG superposé sans modifier l’original."
     },
     {
+      "title": "PrivacyPilot — Masquer les informations sensibles",
+      "content": "Cliquer sur PrivacyPilot dans l’en-tête, placer la tête de lecture dans la vidéo, choisir flou, mosaïque ou cache opaque, puis tracer un rectangle, une ellipse ou un polygone directement sur le lecteur. Le masque devient un clip indépendant à déplacer ou étirer sur une piste supérieure. Dans Vidéo, ajuster forme, intensité, couleur et géométrie ; les images clés manuelles permettent de déplacer et redimensionner le masque dans le temps. Aucun suivi automatique des visages. Vérifier le fichier MP4 final, notamment chaque passage où une donnée sensible est visible."
+    },
+    {
+      "title": "Titres basiques et avancés — Modifier dans le montage",
+      "content": "Ouvrir Titres dans la barre horizontale. T+ ajoute un titre libre. Les sections Basiques et Avancés donnent accès aux modèles, avec recherche et filtres. Cliquer sur un modèle pour l’ajouter à une piste de texte. Sélectionner le clip et le déplacer ou le redimensionner proportionnellement dans le lecteur. Dans l’inspecteur Vidéo, ouvrir les calques de texte pour modifier séparément titre, sous-titre ou tout autre texte, police, taille, graisse, couleur, alignement et animation. Modifier les décorations ou remplacer les images sans changer le modèle d’origine."
+    },
+    {
+      "title": "ExoCutPilot Titles — Créer un modèle personnalisé",
+      "content": "Depuis Titres, ouvrir ExoCutPilot Titles en bas de la bibliothèque (également accessible depuis Insertion). Créer ou ouvrir un modèle, ajouter du texte, rectangle, ellipse, losange, anneau, images PNG/JPEG/WebP ou SVG importé sous forme rasterisée. Régler dimensions, position, rotation, opacité, contours, arrondis, dégradés et ordre des calques. Sélectionner le calque pour le déplacer ou redimensionner avec ses poignées. Les calques peuvent être masqués, verrouillés, dupliqués et réordonnés."
+    },
+    {
+      "title": "Titles — Timeline, animations et publication des modèles",
+      "content": "Définir la durée du titre et de ses calques. Dans la timeline du titre, tirer les extrémités d’un calque pour déterminer son début et sa fin, déplacer le clip de calque et ajouter une image clé d’opacité avec le bouton losange. Les images clés se déplacent sur la timeline ; une entrée, une sortie et un mouvement continu sont configurables selon le calque. Prévisualiser, puis Publier : le modèle est ajouté à la bibliothèque locale. L’import/export d’un modèle JSON permet le transfert. Le format SVG animé externe natif, les PSD et l’animation dotLottie exportable ne sont pas pris en charge comme calques animés natifs ; vérifier les médias après import."
+    },
+    {
+      "title": "Titres religieux et autres familles graphiques",
+      "content": "La bibliothèque compte 283 titres avancés et 140 titres basiques historiques. Les familles couvrent notamment Lower Thirds, cinéma, journalisme, pédagogie, réseaux sociaux, événementiel, cultures africaines, statistiques, horloge, date, fil d’actualité, météo et religieux. La 1.0.9 ajoute 60 titres religieux (lecture biblique, prédication, louange, prière, témoignage, culte, grâce, baptême, communion, mariage, évangélisation, veillée) et six mouvements : descente, glissement à droite, déploiement, révélation verticale, rebond et bascule."
+    },
+    {
+      "title": "Titres dynamiques — Horloge et date",
+      "content": "Insérer un modèle Horloge ou Date, puis ouvrir son calque de texte dans Vidéo. Dans Type de texte, choisir Heure du PC, Date du PC ou Date et heure du PC pour la synchronisation automatique, ou une heure/date fixe pour renseigner une valeur manuellement. Le mode heure de départ + temps écoulé reste disponible sur les modèles compatibles. En MP4, le texte est incorporé à l’image et ne se synchronise plus avec le PC du spectateur."
+    },
+    {
+      "title": "Fil d’actualité, météo et données TXT/JSON",
+      "content": "Choisir un modèle de bandeau dynamique. Activer Défilement horizontal en boucle et ajuster vitesse et espacement. Pour les données, choisir un fichier TXT ou JSON local ; indiquer le chemin d’une valeur JSON si nécessaire (weather.temperature, par exemple). Une API HTTPS publique peut être utilisée uniquement si l’utilisateur le souhaite et si le service accepte les requêtes du WebView ; éviter les clés secrètes. Actualiser ou figer le dernier contenu disponible pour continuer hors ligne. Le modèle météo ne contient pas un service météo intégré par défaut."
+    },
+    {
+      "title": "Scènes — Ouverture, Interlude et Clôture",
+      "content": "Dans Scènes, parcourir les 50 génériques animés (20 ouvertures, 10 interludes, 20 clôtures) de 5 ou 10 secondes. Survoler un modèle, sélectionner et choisir l’emplacement. Au début : décale les pistes sans modifier les clips. À la fin : ajoute après le dernier clip. À la tête : une coupe commune est obligatoire ; un clip en cours traversant la tête empêche cette insertion. Superposer ajoute les calques sans fond plein écran. Les textes, couleurs et animations demeurent éditables."
+    },
+    {
+      "title": "Plateau virtuel — Encadrer une vidéo",
+      "content": "Dans Scènes → Plateau, choisir parmi 36 décors (12 univers × 3 compositions). La fenêtre transparente accueille automatiquement la vidéo et ses fonds en conservant leurs proportions. Choisir Tout le montage, De la tête jusqu’à la fin, Durée personnalisée à la tête ou Sélection A/B, puis insérer. Le plateau reste indépendant sur la timeline : avancer, reculer, étirer, masquer ou supprimer le clip de plateau sans découper la vidéo. Les titres ordinaires restent au-dessus. Dans Vidéo, régler X, Y, largeur et hauteur de la fenêtre ; adapter manuellement les ornements si nécessaire. Les plateaux personnalisés publiés dans Titles apparaissent aussi dans Scènes."
+    },
+    {
+      "title": "Chroma Key — Supprimer le fond d’une vidéo",
+      "content": "Sélectionner la vidéo, ouvrir Vidéo → Incrustation chromatique, activer Supprimer une couleur d’arrière-plan. Choisir vert, bleu, rouge, noir ou une couleur personnalisée (pipette si disponible). Ajuster Tolérance et Adoucissement. Choisir transparence ou couleur unie ; pour une image ou une vidéo, importer le média, le sélectionner dans le panneau puis Ajouter le fond sous cette vidéo. Le fond est indépendant et une courte vidéo de fond boucle sans son. Combiner avec un plateau si souhaité. Utiliser un fond uniforme éclairé et éviter des vêtements de même couleur ; ce traitement chromatique n’est pas un détourage IA. Si l’aperçu est limité par WebView2, le moteur natif FFmpeg conserve le traitement à l’export."
+    },
+    {
+      "title": "Packs FX — Habillages transparents",
+      "content": "Ouvrir Packs FX, filtrer par catégorie et survoler une miniature pour voir son animation. Les 108 habillages natifs animés (dont 72 ajoutés en 1.0.9) se composent de calques transparents : annotations, réseaux sociaux, ambiances, cinéma, journalisme, pédagogie, religieux, événementiel et cultures africaines. Cliquer pour ajouter sur la timeline ; personnaliser les calques depuis l’inspecteur. Les 24 illustrations historiques restent disponibles."
+    },
+    {
       "title": "Effets, raccords, animations et TutorielPilot",
-      "content": "Les catégories Effets et Transitions proposent des miniatures. Studio+ offre les raccords entre deux clips, l’écran partagé et la vitesse variable. TutorielPilot fournit flèches, encadrés, cercles et focus animés sur pistes supérieures. Les packs originaux s’exportent en MP4."
+      "content": "Les catégories Effets et Transitions proposent des miniatures ; survoler pour visualiser une animation. Sélectionner un clip ou glisser une transition, puis choisir Entrée ou Sortie dans l’inspecteur. Les 160 préréglages incluent « Aucune » ; les groupes Spirituel, Journalistique et Cinéma ajoutent notamment des rideaux, biseaux, chevrons, projecteurs et vitraux. Les raccords entre clips, distincts des transitions d’entrée et sortie, restent accessibles dans Studio+, ainsi que l’écran partagé et la vitesse variable. TutorielPilot fournit flèches, encadrés, cercles et focus animés. Les packs originaux s’exportent en MP4."
     },
     {
       "title": "SmartMontage et SceneTemplates complets",
-      "content": "Choisir un modèle de film avec intro, parties centrales et conclusion, puis affecter les médias aux emplacements. Le moteur réutilise effets, transitions, zooms et animations existants avec variations contrôlées. Les plans restent éditables sur la timeline."
+      "content": "SmartMontage permet de choisir un modèle de film avec intro, parties centrales et conclusion, puis d’affecter les médias aux emplacements. Le moteur réutilise effets, transitions, zooms et animations existants avec variation contrôlée. Les plans restent éditables. Sur un montage existant, l’action non destructive ajoute uniquement une introduction et une conclusion ; la création d’un nouveau film exige confirmation. Pour un générique seul ou un plateau, utiliser Scènes — compositions rapides plutôt que la génération d’un film complet."
     },
     {
       "title": "Mixeur, REC et contrôle du son",
@@ -35,7 +79,7 @@
     },
     {
       "title": "Exports et publication",
-      "content": "Exporter tout le film, une plage A/B ou une sélection de clips en MP4. Choisir CPU ou encodeur accéléré compatible. PublicationPilot produit successivement plusieurs formats paysage, carré ou vertical. Vérifier le cadrage avant publication."
+      "content": "Exporter tout le film, une plage A/B ou une sélection de clips en MP4. Choisir CPU ou encodeur accéléré compatible ; PublicationPilot produit successivement plusieurs formats paysage, carré ou vertical. Les titres animés utilisent un flux transparent local préparé avant l’export ; les très longues animations peuvent demander davantage de temps et d’espace disque. Les données API sont figées avant le rendu, sans requête pendant l’export. Les horloges avancent virtuellement depuis l’heure de début captée lors de la préparation ; elles ne restent pas interactives dans le MP4. Vérifier cadrage, son et masquage des données privées avant publication."
     },
     {
       "title": "Modules complémentaires v1.0",
@@ -43,11 +87,11 @@
     },
     {
       "title": "Installer ExoCut Pilot sur Windows",
-      "content": "L’installeur NSIS autonome inclut WebView2, FFmpeg et FFprobe lorsqu’il est construit avec le script de release et ses prérequis vérifiés. Les sources ZIP ne sont pas des installateurs. L’exécutable NSIS doit être compilé puis testé sur Windows."
+      "content": "Télécharger la version recommandée 1.0.9 pour Windows 10/11 x64 dans la section Télécharger du site. La 1.0.4 reste disponible en archive. L’installateur NSIS autonome peut inclure WebView2, FFmpeg et FFprobe selon sa construction. Les sources ZIP ne sont pas des installateurs. Conserver les sauvegardes de vos projets avant une mise à jour et vérifier l’installation et les exports."
     },
     {
       "title": "Sécurité et vie privée",
-      "content": "Les médias restent locaux. Aucun compte, serveur externe ou abonnement n’est nécessaire pour monter et exporter. Ne pas publier des images/voix sans autorisation. Les projets peuvent contenir des chemins locaux ; nettoyer les données sensibles avant partage."
+      "content": "Le montage et l’export fonctionnent hors ligne. Les ressources, projets, captures et titres publiés restent locaux. Les sources HTTPS des titres dynamiques sont facultatives : une connexion explicite est nécessaire pour les actualiser, et le fournisseur distant peut traiter les données de connexion. Préférer TXT/JSON local ou figer le dernier contenu lorsque le montage doit rester hors ligne. Ne pas publier des images/voix sans autorisation. Nettoyer les données sensibles, chemins locaux et journaux avant partage."
     },
     {
       "title": "CapturePilot — Enregistrer l’écran et les applications (Windows)",
@@ -86,6 +130,38 @@
     {
       "keys": "Flèches sur A/B",
       "action": "Déplacer le point de boucle de 0,1 s (Maj : 1 s)"
+    }
+  ],
+  "release_history": [
+    {
+      "version": "1.0.9",
+      "title": "Virtual Studio & Faith Motion",
+      "content": "36 plateaux virtuels, Chroma Key, 60 titres religieux, 72 nouveaux FX, 72 nouvelles variantes de transition et six nouveaux mouvements de calque."
+    },
+    {
+      "version": "1.0.8",
+      "title": "Dynamic Scenes & Motion",
+      "content": "50 génériques autonomes, titres horaires/date/actualités/météo, données locales et API optionnelles, 36 FX animés, navigation horizontale Scènes/SmartMontage et flux transparent d’export sans limite artificielle de 60 secondes."
+    },
+    {
+      "version": "1.0.7",
+      "title": "Titles Composition & Motion",
+      "content": "180 nouveaux modèles animés, personnalisation indépendante des textes et sous-titres, déplacement et redimensionnement dans le lecteur, formes vectorielles et gamme de titres africains."
+    },
+    {
+      "version": "1.0.6",
+      "title": "Correctifs Titles",
+      "content": "Poignées individuelles, durée et déplacement des calques, images clés d’opacité, titres basiques et avancés séparés et champs de texte indépendants."
+    },
+    {
+      "version": "1.0.5",
+      "title": "Première intégration Titles",
+      "content": "Éditeur graphique avec calques, chronologie, animations, import d’images, bibliothèque locale et nouvelle navigation horizontale."
+    },
+    {
+      "version": "1.0.4",
+      "title": "CapturePilot & PrivacyPilot",
+      "content": "Capture Windows et aperçu des sources améliorés, masques de confidentialité manuels, boucle A/B ajustable."
     }
   ]
 }

@@ -6,18 +6,26 @@ esc=lambda s: html.escape(str(s),quote=True)
 check=json.loads((base/'check.json').read_text(encoding='utf-8'))
 guide=json.loads((D/'guide.json').read_text(encoding='utf-8'))
 charter=json.loads((D/'charte.json').read_text(encoding='utf-8'))
-drive_url=check['download']['windows_x64']
-assert drive_url.startswith('https://drive.google.com/file/d/')
+versions=check['versions']
+latest=check['version']
+assert latest in versions, 'La version active doit figurer dans versions.'
+assert all(url.startswith('https://drive.google.com/file/d/') for url in versions.values())
+drive_url=versions[latest]
+# Liens générés statiquement : pas de requête JSON nécessaire dans le navigateur.
+archive_versions=sorted((v for v in versions if v!=latest),key=lambda v:tuple(map(int,v.split('.'))),reverse=True)
+archive_links=''.join(f'<a href="{esc(versions[v])}" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Version {esc(v)} · archive <span aria-hidden="true">↗</span></a>' for v in archive_versions)
+download_links=f'<a href="{esc(drive_url)}" class="btn btn-primary btn-download" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↓</span> Windows x64 · v{esc(latest)} <span aria-hidden="true">↗</span></a>'+archive_links
+history=''.join(f'<section class="guide-chapter"><span class="chapter-index">VERSION {esc(r["version"])}</span><h3>{esc(r["title"])}</h3><p>{esc(r["content"])}</p></section>' for r in guide.get('release_history',[]))
 
 def docplain(filename):
     content=(D/filename).read_text(encoding='utf-8').strip()
-    chunks=re.split(r'\n\s*\n',content)
+    # Retirer seulement le titre : préserver les notices et chaque clause.
+    content=content.split('\n',1)[1] if '\n' in content else ''
+    chunks=re.split(r'\n\s*\n|\n(?=\d+\.\s)',content)
     items=[]
-    for i,par in enumerate(chunks):
+    for par in chunks:
         par=par.strip()
         if not par: continue
-        if i==0: # title already in page heading
-            continue
         if re.match(r'^\d+\.\s',par):
             title,_,body=par.partition('. ')
             # separate heading from first sentence using the next '. '
@@ -54,23 +62,30 @@ def docarticle(slug,title,kicker,lead,inside):
     </article>'''
 
 about=docplain('about_web.txt')
-about_content=f'''<figure class="doc-figure"><img src="icons/About.PNG" alt="Fenêtre À propos d’ExoCut Pilot" loading="lazy"><figcaption>Fenêtre « À propos » du logiciel</figcaption></figure><div class="prose-flow">{about}</div>'''
+about_content=f'''<figure class="doc-figure"><img src="icons/scenes_1.webp" alt="Interface ExoCut Pilot 1.0.9 avec plateau virtuel et inspecteur vidéo" loading="lazy"><figcaption>ExoCut Pilot 1.0.9 — montage et plateau virtuel</figcaption></figure><div class="prose-flow">{about}</div>'''
 privacy=docplain('privacy_web.txt')
 terms=docplain('terms_conditions_web.txt')
 
+chapter_images={
+  'ExoCutPilot Titles — Créer un modèle personnalisé':('Titles.webp','Studio Titles : calques, poignées, propriétés et timeline'),
+  'Scènes — Ouverture, Interlude et Clôture':('scenes.webp','Bibliothèque des scènes animées et choix de l’emplacement'),
+  'Plateau virtuel — Encadrer une vidéo':('scenes_1.webp','Plateau dans le lecteur et réglages de la fenêtre vidéo'),
+}
 chapters=[]
 for n,chapter in enumerate(guide['chapters'],1):
     chapter_id=f'guide-chap-{n}'
-    chapters.append(f'<section class="guide-chapter" id="{chapter_id}" data-guide-chapter><span class="chapter-index">CHAPITRE {n:02d}</span><h3>{esc(chapter["title"])}</h3><p>{esc(chapter["content"])}</p></section>')
+    illustration=chapter_images.get(chapter['title'])
+    figure=f'<figure class="doc-figure guide-illustration"><img src="icons/{esc(illustration[0])}" alt="{esc(illustration[1])}" loading="lazy"><figcaption>{esc(illustration[1])}</figcaption></figure>' if illustration else ''
+    chapters.append(f'<section class="guide-chapter" id="{chapter_id}" data-guide-chapter><span class="chapter-index">CHAPITRE {n:02d}</span><h3>{esc(chapter["title"])}</h3><p>{esc(chapter["content"])}</p>{figure}</section>')
 shortcutrows=''.join(f'<tr><th scope="row"><kbd>{esc(k["keys"])}</kbd></th><td>{esc(k["action"])}</td></tr>' for k in guide['shortcuts'])
 guide_content=f'''<div class="doc-intro-row"><div><span class="small-label">Édition {esc(guide['version'])}</span><p>{esc(guide['overview'])}</p></div><span class="small-label">Mis à jour le {esc(guide['updated'])}</span></div>
-    <div class="guide-tools"><label for="guide-search">Rechercher dans le guide</label><input type="search" id="guide-search" autocomplete="off" placeholder="Ex. mixeur, CapturePilot, MP4…"><p id="guide-search-count" class="search-feedback" aria-live="polite"></p></div>
+    <div class="guide-tools"><label for="guide-search">Rechercher dans le guide</label><input type="search" id="guide-search" autocomplete="off" placeholder="Ex. plateau, Chroma Key, Titles, MP4…"><p id="guide-search-count" class="search-feedback" aria-live="polite"></p></div>
     <h2>Les étapes du manuel</h2><div class="guide-chapters">{''.join(chapters)}</div><p id="guide-empty" hidden>Aucun chapitre ne correspond à votre recherche.</p>
     <h2>Raccourcis clavier</h2><div class="table-wrap"><table class="shortcut-table"><thead><tr><th>Raccourci</th><th>Action</th></tr></thead><tbody>{shortcutrows}</tbody></table></div>'''
 
 meta_items=[('Version',check['version']),('Plateforme',check['platform']),('Éditeur','EXPONENTIEL-GABON'),('Compte requis','Non'),('Paiement requis','Non'),('Assistance',check['support']['email'])]
 meta_cards=''.join(f'<div class="meta-cell"><span>{esc(k)}</span><strong>{esc(v)}</strong></div>' for k,v in meta_items)
-version_content=f'''<div class="meta-grid">{meta_cards}</div><div class="doc-info-panel"><h2>Obtenir ExoCut Pilot</h2><p>Le lien de distribution Windows indiqué dans les métadonnées du projet est disponible sur Google Drive.</p><a href="{esc(drive_url)}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Ouvrir le téléchargement <span aria-hidden="true">↗</span></a><p class="fineprint">Lien externe fourni dans le fichier check.json du projet. Le contenu distant n’est pas contrôlé par ce site.</p></div>'''
+version_content=f'''<div class="meta-grid">{meta_cards}</div><div class="doc-info-panel"><h2>Télécharger ExoCut Pilot</h2><p>La version {esc(latest)} est l’édition la plus récente. Les anciennes versions restent disponibles en téléchargement séparé.</p><div class="version-downloads">{download_links}</div><p class="fineprint">Liens Google Drive fournis dans check.json. Le contenu distant n’est pas contrôlé par ce site.</p></div><h2 class="release-heading">Historique des versions 1.0.4 à {esc(latest)}</h2><div class="guide-chapters">{history}</div>'''
 charter_items=''.join(f'<div class="charter-item"><span class="charter-number">{i:02d}</span><h3>{esc(item["title"])}</h3><p>{esc(item["description"])}</p></div>' for i,item in enumerate(charter,1))
 charter_content=f'<div class="charter-grid">{charter_items}</div>'
 docs=[
@@ -95,7 +110,7 @@ htmlpage=f'''<!DOCTYPE html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#08101c">
-  <meta name="description" content="ExoCut Pilot, studio de montage vidéo gratuit, local et multipiste pour Windows, par EXPONENTIEL-GABON.">
+  <meta name="description" content="ExoCut Pilot, studio de montage vidéo local et gratuit pour Windows : Titles, scènes animées, plateaux virtuels, Chroma Key et mixage, par EXPONENTIEL-GABON.">
   <title>ExoCut Pilot — Studio de montage vidéo libre et hors ligne</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="style.css">
@@ -123,37 +138,47 @@ htmlpage=f'''<!DOCTYPE html>
       <div class="hero-copy">
         <div class="eyebrow"><span class="glowdot" aria-hidden="true"></span> EXPONENTIEL-GABON <span class="slash">/</span> NOUS CRÉONS L’AVENIR</div>
         <h1>Imaginez. Montez.<br><span>Donnez vie à vos idées.</span></h1>
-        <p class="hero-lead">Un studio de montage vidéo complet et gratuit, pensé pour les créateurs, les formateurs et les entreprises. <strong>Vos médias restent chez vous.</strong></p>
+        <p class="hero-lead">Un studio de montage vidéo complet et gratuit pour les créateurs, les formateurs et les entreprises : titres animés, plateaux virtuels, incrustation chromatique et mixage local. <strong>Vos médias restent chez vous.</strong></p>
         <div class="hero-actions"><a class="btn btn-primary" href="#demarrer">Découvrir le téléchargement <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="#/documents/guide" data-document-link="guide">Consulter le guide <span aria-hidden="true">→</span></a></div>
         <div class="hero-metrics"><div><strong>30</strong><span>pistes au maximum</span></div><div><strong>100 %</strong><span>montage local</span></div><div><strong>0 €</strong><span>abonnement requis</span></div></div>
       </div>
-      <div class="hero-visual"><div class="hero-image-glow"></div><div class="app-window"><div class="app-window-top"><span class="window-dots"><i></i><i></i><i></i></span><span>EXOCUT PILOT <span class="window-dot">•</span> STUDIO</span><span class="window-badge">MULTIPISTE</span></div><img src="icons/Interface_principale.PNG" alt="Interface principale d’ExoCut Pilot montrant le lecteur, les médias et la timeline" loading="eager"></div><div class="visual-caption"><span class="mini-signal" aria-hidden="true">✦</span> Un véritable espace de création, sur votre PC Windows</div></div>
+      <div class="hero-visual"><div class="hero-image-glow"></div><div class="app-window"><div class="app-window-top"><span class="window-dots"><i></i><i></i><i></i></span><span>EXOCUT PILOT <span class="window-dot">•</span> STUDIO</span><span class="window-badge">MULTIPISTE</span></div><img src="icons/scenes_1.webp" alt="Interface principale d’ExoCut Pilot 1.0.9 affichant un plateau virtuel, le lecteur, la timeline et l’inspecteur" loading="eager"></div><div class="visual-caption"><span class="mini-signal" aria-hidden="true">✦</span> Un véritable espace de création, sur votre PC Windows</div></div>
     </section>
 
     <div class="section-divider container"></div>
     <section id="fonctions" class="features-section section-wrap container">
-      <div class="section-heading"><div><div class="section-kicker">LE STUDIO</div><h2>Tout pour transformer vos idées en vidéo.</h2><p>Montage libre, tutoriels, automatisation et finalisation audio : retrouvez l’essentiel dans un seul environnement.</p></div><span class="section-number">01 / 04</span></div>
+      <div class="section-heading"><div><div class="section-kicker">LE STUDIO</div><h2>Tout pour transformer vos idées en vidéo.</h2><p>Montage libre, création de titres, habillages animés, production sur plateau virtuel et finalisation audio dans un seul environnement.</p></div><span class="section-number">01 / 04</span></div>
       <div class="features-grid">
         <article class="feature-card"><div class="feature-symbol">▤</div><h3>Timeline professionnelle</h3><p>Jusqu’à 10 pistes vidéo, 10 pistes texte et 10 pistes audio. Découpes, transitions, fondus et boucle A/B.</p><span class="feature-label">MONTAGE</span></article>
         <article class="feature-card"><div class="feature-symbol">◉</div><h3>CapturePilot & tutoriels</h3><p>Capture du bureau et des fenêtres Windows, microphone, CameraZoom et annotations pédagogiques.</p><span class="feature-label">FORMATION</span></article>
-        <article class="feature-card"><div class="feature-symbol">✳</div><h3>Création automatique</h3><p>StoryMaker, SmartMontage et SceneTemplates avec effets, animations et transitions adaptables.</p><span class="feature-label">CRÉATION</span></article>
+        <article class="feature-card"><div class="feature-symbol">✳</div><h3>Création automatique</h3><p>StoryMaker, SmartMontage, 50 génériques d’ouverture, d’interlude et de clôture, sans découpe des médias pour les scènes rapides.</p><span class="feature-label">CRÉATION</span></article>
         <article class="feature-card"><div class="feature-symbol">≋</div><h3>Audio & narration</h3><p>Mixeur multipiste, enregistrement vocal, traitements Master et mesure AudioCheck LUFS.</p><span class="feature-label">SON</span></article>
         <article class="feature-card"><div class="feature-symbol">↗</div><h3>PublicationPilot</h3><p>Export MP4 et profils de diffusion : paysage, carré, vertical ou connexion limitée.</p><span class="feature-label">EXPORT</span></article>
         <article class="feature-card"><div class="feature-symbol">⌁</div><h3>Extensions locales</h3><p>Prise en charge facultative de Frei0r, de l’aperçu dotLottie et du filtrage RNNoise selon configuration.</p><span class="feature-label">EXTENSIONS</span></article>
+        <article class="feature-card"><div class="feature-symbol">T</div><h3>ExoCutPilot Titles</h3><p>283 titres avancés et 140 basiques, création de modèles, formes, calques, animations et textes dynamiques. Dont 60 titres religieux.</p><span class="feature-label">TITRAGE</span></article>
+        <article class="feature-card"><div class="feature-symbol">▣</div><h3>Plateaux virtuels</h3><p>36 décors animés avec fenêtre vidéo transparente. Habillez tout le montage ou une séquence, sans couper les clips.</p><span class="feature-label">STUDIO VIRTUEL</span></article>
+        <article class="feature-card"><div class="feature-symbol">◈</div><h3>Chroma Key</h3><p>Supprimez un fond de couleur, ajustez la tolérance et les contours, puis ajoutez une couleur, une image ou une vidéo derrière le sujet.</p><span class="feature-label">INCRUSTATION</span></article>
+        <article class="feature-card"><div class="feature-symbol">✦</div><h3>Transitions & Packs FX</h3><p>160 préréglages de transition dont « Aucune », 108 habillages animés transparents et 24 illustrations historiques, modifiables dans le montage.</p><span class="feature-label">MOTION DESIGN</span></article>
+        <article class="feature-card"><div class="feature-symbol">◷</div><h3>Titres dynamiques</h3><p>Horloges et dates PC ou fixes, textes défilants, données TXT/JSON et API HTTPS facultative. Export local des données figées.</p><span class="feature-label">INFORMATION</span></article>
+        <article class="feature-card"><div class="feature-symbol">◇</div><h3>PrivacyPilot</h3><p>Flou, mosaïque et caches opaques avec formes et images clés manuelles : masquez les informations sensibles avant diffusion.</p><span class="feature-label">CONFIDENTIALITÉ</span></article>
       </div>
     </section>
 
     <section id="apercu" class="showcase-section section-wrap container">
-      <div class="section-heading"><div><div class="section-kicker">EN IMAGES</div><h2>Découvrez ExoCut Pilot de l’intérieur.</h2><p>Les captures proviennent de l’application : depuis son démarrage jusqu’au mixage sonore.</p></div><span class="section-number">02 / 04</span></div>
+      <div class="section-heading"><div><div class="section-kicker">EN IMAGES</div><h2>Découvrez ExoCut Pilot de l’intérieur.</h2><p>Captures réelles de la version 1.0.9 et vues historiques des outils de montage et de mixage.</p></div><span class="section-number">02 / 04</span></div>
       <div class="showcase-grid">
-        <figure class="screenshot-card screenshot-large"><div class="screenshot-image"><img src="icons/Splascreen.PNG" alt="Écran de démarrage d’ExoCut Pilot avec chargement des modules" loading="lazy"></div><figcaption><span class="screenshot-n">01</span><div><strong>Un lancement soigné</strong><p>Le splash screen prépare votre studio de travail.</p></div></figcaption></figure>
-        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/Table_de_mixage.PNG" alt="Table de mixage multipiste et réglages audio d’ExoCut Pilot" loading="lazy"></div><figcaption><span class="screenshot-n">02</span><div><strong>Table de mixage</strong><p>Réglages par piste, niveaux et Master.</p></div></figcaption></figure>
-        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/About.PNG" alt="Fenêtre À propos d’ExoCut Pilot avec informations sur le logiciel" loading="lazy"></div><figcaption><span class="screenshot-n">03</span><div><strong>À propos du logiciel</strong><p>Les engagements d’EXPONENTIEL-GABON.</p></div></figcaption></figure>
+        <figure class="screenshot-card screenshot-wide"><div class="screenshot-image"><img src="icons/scenes_1.webp" alt="Plateau virtuel Patrimoines et transmission avec la vidéo encadrée et les réglages de la fenêtre" loading="lazy"></div><figcaption><span class="screenshot-n">01</span><div><strong>Plateau virtuel — v1.0.9</strong><p>Le montage reste indépendant dans une fenêtre vidéo ajustable.</p></div></figcaption></figure>
+        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/Titles.webp" alt="Studio ExoCutPilot Titles, calques du titre et sous-titre, propriétés et timeline" loading="lazy"></div><figcaption><span class="screenshot-n">02</span><div><strong>ExoCutPilot Titles</strong><p>Créer, animer et publier ses propres compositions graphiques.</p></div></figcaption></figure>
+        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/scenes.webp" alt="Bibliothèque des compositions rapides avec catégories Ouverture, Interlude, Clôture et Plateau" loading="lazy"></div><figcaption><span class="screenshot-n">03</span><div><strong>Scènes animées et plateaux</strong><p>50 génériques et 36 décors prêts à personnaliser.</p></div></figcaption></figure>
+        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/Interface_principale.PNG" alt="Ancienne interface principale du studio ExoCut Pilot" loading="lazy"></div><figcaption><span class="screenshot-n">04</span><div><strong>Montage multipiste</strong><p>Capture historique de l’interface de la version précédente.</p></div></figcaption></figure>
+        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/Splascreen.PNG" alt="Écran de démarrage d’ExoCut Pilot" loading="lazy"></div><figcaption><span class="screenshot-n">05</span><div><strong>Écran de démarrage</strong><p>Capture historique du lancement du studio.</p></div></figcaption></figure>
+        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/Table_de_mixage.PNG" alt="Table de mixage multipiste et réglages audio" loading="lazy"></div><figcaption><span class="screenshot-n">06</span><div><strong>Table de mixage</strong><p>Réglages par piste, niveaux et Master — capture historique.</p></div></figcaption></figure>
+        <figure class="screenshot-card"><div class="screenshot-image"><img src="icons/About.PNG" alt="Ancienne fenêtre À propos d’ExoCut Pilot" loading="lazy"></div><figcaption><span class="screenshot-n">07</span><div><strong>À propos du logiciel</strong><p>Informations sur l’éditeur — capture historique.</p></div></figcaption></figure>
       </div>
     </section>
 
     <section id="demarrer" class="download-section section-wrap container">
-      <div class="download-panel"><div class="download-copy"><div class="section-kicker">INSTALLATION WINDOWS</div><h2>Prêt à créer ?<br>Votre studio vous attend.</h2><p>ExoCut Pilot pour Windows 10/11 (64 bits). Le téléchargement est accessible via le lien Google Drive fourni par l’éditeur.</p><div class="download-actions"><a href="{esc(drive_url)}" class="btn btn-primary btn-download" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↓</span> Télécharger pour Windows <span aria-hidden="true">↗</span></a><a class="download-help" href="#/documents/guide" data-document-link="guide">Voir le guide d’installation <span aria-hidden="true">→</span></a></div><p class="download-disclaimer">Lien externe Google Drive. Vérifiez le fichier avant installation.</p></div><div class="download-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><img src="icons/icon-256x256.png" alt=""><span>ExoCut Pilot</span><small>ÉDITION WINDOWS</small></div></div>
+      <div class="download-panel"><div class="download-copy"><div class="section-kicker">INSTALLATION WINDOWS</div><h2>Prêt à créer ?<br>Votre studio vous attend.</h2><p>ExoCut Pilot pour Windows 10/11 (64 bits). Téléchargez la version actuelle {esc(latest)} ou retrouvez une ancienne version.</p><div class="download-actions">{download_links}<a class="download-help" href="#/documents/guide" data-document-link="guide">Voir le guide d’installation <span aria-hidden="true">→</span></a></div><p class="download-disclaimer">Liens externes Google Drive fournis par l’éditeur. Vérifiez le fichier avant installation.</p></div><div class="download-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><img src="icons/icon-256x256.png" alt=""><span>ExoCut Pilot</span><small>ÉDITION WINDOWS · v{esc(latest)}</small></div></div>
     </section>
 
     <section id="support" class="documents-section section-wrap container">
@@ -174,7 +199,7 @@ htmlpage=f'''<!DOCTYPE html>
     </div>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="icon.png" width="30" height="30" alt=""><div><strong>ExoCut Pilot</strong><span>EXPONENTIEL-GABON · « Nous créons l’avenir. »</span></div></div><div class="footer-meta"><span>© 2026 EXPONENTIEL-GABON</span><span>Logiciel sous licence MIT · Composants tiers soumis à leurs licences</span></div></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="icon.png" width="30" height="30" alt=""><div><strong>ExoCut Pilot</strong><span>EXPONENTIEL-GABON · « Nous créons l’avenir. »</span></div></div><div class="footer-meta"><span>© 2026–2027 EXPONENTIEL-GABON</span><span>Logiciel sous licence MIT · Composants tiers soumis à leurs licences</span></div></div></footer>
 </body>
 </html>
 '''

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.9",
   "titleApp": "ExoCut Pilot",
-  "about": "Éditeur vidéo gratuit et local, avec capture écran et fenêtres Windows (CapturePilot), montage multipiste, mixage, SmartMontage et export MP4.",
+  "about": "Studio de montage vidéo gratuit et local pour Windows : capture et montage multipiste, PrivacyPilot, ExoCutPilot Titles, scènes animées, plateaux virtuels, incrustation chromatique, SmartMontage, mixage et export MP4.",
   "database": "https://codprox.github.io/appinfos/exocutpilot/data/",
   "x86_64": "",
   "arm64": "",
